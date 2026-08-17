@@ -1,0 +1,10341 @@
+{
+  "fontName": "Brighthead",
+  "fontVersion": "Version 0.9",
+  "engravingDefaults": {
+    "arrowShaftThickness": 0.1,
+    "barlineSeparation": 0.6,
+    "beamSpacing": 0.25,
+    "beamThickness": 0.7,
+    "bracketThickness": 0.45,
+    "dashedBarlineDashLength": 0.67,
+    "dashedBarlineGapLength": 0.67,
+    "dashedBarlineThickness": 0.16,
+    "hairpinThickness": 0.18,
+    "legerLineExtension": 0.4,
+    "legerLineThickness": 0.17,
+    "lyricLineThickness": 0.1,
+    "octaveLineThickness": 0.17,
+    "pedalLineThickness": 0.17,
+    "repeatBarlineDotSeparation": 0.16,
+    "repeatEndingLineThickness": 0.16,
+    "slurEndpointThickness": 0.15,
+    "slurMidpointThickness": 0.25,
+    "staffLineThickness": 0.17,
+    "stemThickness": 0.185,
+    "subBracketThickness": 0.16,
+    "textEnclosureThickness": 0.16,
+    "thickBarlineThickness": 0.7,
+    "thinBarlineThickness": 0.18,
+    "tieEndpointThickness": 0.15,
+    "tieMidpointThickness": 0.25,
+    "tupletBracketThickness": 0.16,
+    "textFontFamily": [
+      "Crimson Pro",
+      "serif"
+    ]
+  },
+  "glyphsWithAnchors": {
+    "noteheadHalf": {
+      "stemDownNW": [
+        -0.2,
+        -0.232
+      ],
+      "stemUpSE": [
+        1.572,
+        0.176
+      ]
+    },
+    "noteheadBlack": {
+      "stemDownNW": [
+        -0.2,
+        -0.14
+      ],
+      "stemUpSE": [
+        1.492,
+        0.14
+      ]
+    }
+  },
+  "glyphBBoxes": {
+    "brace": {
+      "bBoxNE": [
+        0.268,
+        3.98
+      ],
+      "bBoxSW": [
+        -0.002,
+        0.018
+      ]
+    },
+    "reversedBrace": {
+      "bBoxNE": [
+        0.246,
+        3.98
+      ],
+      "bBoxSW": [
+        -0.004,
+        0.018
+      ]
+    },
+    "bracketTop": {
+      "bBoxNE": [
+        1.576,
+        1.1
+      ],
+      "bBoxSW": [
+        -0.004,
+        0.0
+      ]
+    },
+    "bracketBottom": {
+      "bBoxNE": [
+        1.576,
+        0.0
+      ],
+      "bBoxSW": [
+        -0.004,
+        -1.1
+      ]
+    },
+    "reversedBracketTop": {
+      "bBoxNE": [
+        1.58,
+        1.1
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "reversedBracketBottom": {
+      "bBoxNE": [
+        0.5,
+        0.0
+      ],
+      "bBoxSW": [
+        -1.08,
+        -1.1
+      ]
+    },
+    "systemDivider": {
+      "bBoxNE": [
+        4.476,
+        1.496
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.496
+      ]
+    },
+    "systemDividerLong": {
+      "bBoxNE": [
+        4.48,
+        2.076
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.1
+      ]
+    },
+    "systemDividerExtraLong": {
+      "bBoxNE": [
+        5.28,
+        2.028
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.028
+      ]
+    },
+    "splitBarDivider": {
+      "bBoxNE": [
+        0.596,
+        2.004
+      ],
+      "bBoxSW": [
+        -0.604,
+        0.508
+      ]
+    },
+    "staffDivideArrowDown": {
+      "bBoxNE": [
+        1.924,
+        1.92
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "staffDivideArrowUp": {
+      "bBoxNE": [
+        1.92,
+        1.92
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "staffDivideArrowUpDown": {
+      "bBoxNE": [
+        1.924,
+        1.84
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.84
+      ]
+    },
+    "staff1Line": {
+      "bBoxNE": [
+        2.0,
+        2.064
+      ],
+      "bBoxSW": [
+        0.0,
+        1.936
+      ]
+    },
+    "staff2Lines": {
+      "bBoxNE": [
+        2.0,
+        2.564
+      ],
+      "bBoxSW": [
+        0.0,
+        1.436
+      ]
+    },
+    "staff3Lines": {
+      "bBoxNE": [
+        2.0,
+        3.064
+      ],
+      "bBoxSW": [
+        0.0,
+        0.936
+      ]
+    },
+    "staff4Lines": {
+      "bBoxNE": [
+        2.0,
+        3.564
+      ],
+      "bBoxSW": [
+        0.0,
+        0.436
+      ]
+    },
+    "staff5Lines": {
+      "bBoxNE": [
+        2.0,
+        4.064
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.064
+      ]
+    },
+    "staff6Lines": {
+      "bBoxNE": [
+        2.0,
+        4.564
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.564
+      ]
+    },
+    "staff1LineWide": {
+      "bBoxNE": [
+        3.0,
+        2.064
+      ],
+      "bBoxSW": [
+        0.0,
+        1.936
+      ]
+    },
+    "staff2LinesWide": {
+      "bBoxNE": [
+        3.0,
+        2.564
+      ],
+      "bBoxSW": [
+        0.0,
+        1.436
+      ]
+    },
+    "staff3LinesWide": {
+      "bBoxNE": [
+        3.0,
+        3.064
+      ],
+      "bBoxSW": [
+        0.0,
+        0.936
+      ]
+    },
+    "staff4LinesWide": {
+      "bBoxNE": [
+        3.0,
+        3.564
+      ],
+      "bBoxSW": [
+        0.0,
+        0.436
+      ]
+    },
+    "staff5LinesWide": {
+      "bBoxNE": [
+        3.0,
+        4.064
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.064
+      ]
+    },
+    "staff6LinesWide": {
+      "bBoxNE": [
+        3.0,
+        4.564
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.564
+      ]
+    },
+    "staff1LineNarrow": {
+      "bBoxNE": [
+        1.0,
+        2.064
+      ],
+      "bBoxSW": [
+        0.0,
+        1.936
+      ]
+    },
+    "staff2LinesNarrow": {
+      "bBoxNE": [
+        1.0,
+        2.564
+      ],
+      "bBoxSW": [
+        0.0,
+        1.436
+      ]
+    },
+    "staff3LinesNarrow": {
+      "bBoxNE": [
+        1.0,
+        3.064
+      ],
+      "bBoxSW": [
+        0.0,
+        0.936
+      ]
+    },
+    "staff4LinesNarrow": {
+      "bBoxNE": [
+        1.0,
+        3.564
+      ],
+      "bBoxSW": [
+        0.0,
+        0.436
+      ]
+    },
+    "staff5LinesNarrow": {
+      "bBoxNE": [
+        1.0,
+        4.064
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.064
+      ]
+    },
+    "staff6LinesNarrow": {
+      "bBoxNE": [
+        1.0,
+        4.564
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.564
+      ]
+    },
+    "legerLine": {
+      "bBoxNE": [
+        1.648,
+        0.08
+      ],
+      "bBoxSW": [
+        -0.32,
+        -0.08
+      ]
+    },
+    "legerLineWide": {
+      "bBoxNE": [
+        2.448,
+        0.08
+      ],
+      "bBoxSW": [
+        -0.32,
+        -0.08
+      ]
+    },
+    "legerLineNarrow": {
+      "bBoxNE": [
+        0.848,
+        0.08
+      ],
+      "bBoxSW": [
+        -0.32,
+        -0.08
+      ]
+    },
+    "barlineSingle": {
+      "bBoxNE": [
+        0.12,
+        2.68
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.648
+      ]
+    },
+    "barlineDouble": {
+      "bBoxNE": [
+        0.668,
+        2.68
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.648
+      ]
+    },
+    "barlineFinal": {
+      "bBoxNE": [
+        0.912,
+        4.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "barlineReverseFinal": {
+      "bBoxNE": [
+        0.912,
+        4.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "barlineHeavy": {
+      "bBoxNE": [
+        0.5,
+        4.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "barlineHeavyHeavy": {
+      "bBoxNE": [
+        1.372,
+        4.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "barlineDashed": {
+      "bBoxNE": [
+        0.144,
+        4.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "barlineDotted": {
+      "bBoxNE": [
+        0.196,
+        3.988
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "barlineShort": {
+      "bBoxNE": [
+        0.148,
+        4.0
+      ],
+      "bBoxSW": [
+        0.004,
+        2.0
+      ]
+    },
+    "barlineTick": {
+      "bBoxNE": [
+        0.144,
+        4.48
+      ],
+      "bBoxSW": [
+        0.0,
+        3.472
+      ]
+    },
+    "U+E03A": {
+      "bBoxNE": [
+        1.464,
+        4.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "U+E03B": {
+      "bBoxNE": [
+        1.468,
+        4.0
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "U+E03C": {
+      "bBoxNE": [
+        2.432,
+        4.0
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "repeatDots": {
+      "bBoxNE": [
+        0.4,
+        2.68
+      ],
+      "bBoxSW": [
+        0.0,
+        1.272
+      ]
+    },
+    "repeatDot": {
+      "bBoxNE": [
+        0.4,
+        0.2
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.2
+      ]
+    },
+    "segno": {
+      "bBoxNE": [
+        2.076,
+        2.736
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.04
+      ]
+    },
+    "coda": {
+      "bBoxNE": [
+        2.512,
+        2.488
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.504
+      ]
+    },
+    "codaSquare": {
+      "bBoxNE": [
+        3.78,
+        4.228
+      ],
+      "bBoxSW": [
+        0.492,
+        0.0
+      ]
+    },
+    "segnoSerpent1": {
+      "bBoxNE": [
+        1.6,
+        4.648
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.048
+      ]
+    },
+    "segnoSerpent2": {
+      "bBoxNE": [
+        1.6,
+        4.648
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.048
+      ]
+    },
+    "gClef": {
+      "bBoxNE": [
+        2.728,
+        5.068
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.58
+      ]
+    },
+    "gClef15mb": {
+      "bBoxNE": [
+        2.616,
+        4.636
+      ],
+      "bBoxSW": [
+        0.004,
+        -3.64
+      ]
+    },
+    "gClef8vb": {
+      "bBoxNE": [
+        2.604,
+        4.636
+      ],
+      "bBoxSW": [
+        -0.008,
+        -3.556
+      ]
+    },
+    "gClef8va": {
+      "bBoxNE": [
+        2.616,
+        5.56
+      ],
+      "bBoxSW": [
+        0.004,
+        -2.58
+      ]
+    },
+    "gClef15ma": {
+      "bBoxNE": [
+        2.616,
+        5.64
+      ],
+      "bBoxSW": [
+        0.004,
+        -2.58
+      ]
+    },
+    "cClef": {
+      "bBoxNE": [
+        2.668,
+        2.028
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.028
+      ]
+    },
+    "cClef8vb": {
+      "bBoxNE": [
+        2.668,
+        2.028
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.0
+      ]
+    },
+    "fClef": {
+      "bBoxNE": [
+        2.688,
+        1.084
+      ],
+      "bBoxSW": [
+        -0.293,
+        -2.431
+      ]
+    },
+    "fClef15mb": {
+      "bBoxNE": [
+        2.724,
+        1.012
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.0
+      ]
+    },
+    "fClef8vb": {
+      "bBoxNE": [
+        2.724,
+        1.012
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.0
+      ]
+    },
+    "fClef8va": {
+      "bBoxNE": [
+        2.724,
+        2.132
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.456
+      ]
+    },
+    "fClef15ma": {
+      "bBoxNE": [
+        2.724,
+        2.12
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.456
+      ]
+    },
+    "unpitchedPercussionClef1": {
+      "bBoxNE": [
+        1.184,
+        1.024
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.016
+      ]
+    },
+    "unpitchedPercussionClef2": {
+      "bBoxNE": [
+        1.02,
+        1.78
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.78
+      ]
+    },
+    "6stringTabClef": {
+      "bBoxNE": [
+        1.632,
+        3.056
+      ],
+      "bBoxSW": [
+        -0.012,
+        -2.992
+      ]
+    },
+    "4stringTabClef": {
+      "bBoxNE": [
+        1.088,
+        2.016
+      ],
+      "bBoxSW": [
+        -0.012,
+        -2.032
+      ]
+    },
+    "gClefReversed": {
+      "bBoxNE": [
+        2.612,
+        4.636
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.504
+      ]
+    },
+    "gClefTurned": {
+      "bBoxNE": [
+        2.612,
+        4.636
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.504
+      ]
+    },
+    "gClefChange": {
+      "bBoxNE": [
+        2.756,
+        4.548
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.86
+      ]
+    },
+    "cClefChange": {
+      "bBoxNE": [
+        1.868,
+        1.352
+      ],
+      "bBoxSW": [
+        0.016,
+        -1.352
+      ]
+    },
+    "fClefChange": {
+      "bBoxNE": [
+        2.908,
+        1.092
+      ],
+      "bBoxSW": [
+        -0.117,
+        -2.559
+      ]
+    },
+    "clef8": {
+      "bBoxNE": [
+        0.704,
+        1.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "clef15": {
+      "bBoxNE": [
+        1.296,
+        1.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "timeSig0": {
+      "bBoxNE": [
+        1.6,
+        1.0
+      ],
+      "bBoxSW": [
+        0.104,
+        -1.0
+      ]
+    },
+    "timeSig1": {
+      "bBoxNE": [
+        1.268,
+        1.0
+      ],
+      "bBoxSW": [
+        0.216,
+        -1.0
+      ]
+    },
+    "timeSig2": {
+      "bBoxNE": [
+        1.801,
+        0.988
+      ],
+      "bBoxSW": [
+        0.003,
+        -1.008
+      ]
+    },
+    "timeSig3": {
+      "bBoxNE": [
+        1.588,
+        1.0
+      ],
+      "bBoxSW": [
+        0.104,
+        -1.0
+      ]
+    },
+    "timeSig4": {
+      "bBoxNE": [
+        1.928,
+        0.997
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.004
+      ]
+    },
+    "timeSig5": {
+      "bBoxNE": [
+        1.532,
+        1.0
+      ],
+      "bBoxSW": [
+        0.104,
+        -1.0
+      ]
+    },
+    "timeSig6": {
+      "bBoxNE": [
+        1.568,
+        1.0
+      ],
+      "bBoxSW": [
+        0.104,
+        -1.0
+      ]
+    },
+    "timeSig7": {
+      "bBoxNE": [
+        1.512,
+        1.0
+      ],
+      "bBoxSW": [
+        0.124,
+        -1.0
+      ]
+    },
+    "timeSig8": {
+      "bBoxNE": [
+        1.592,
+        1.0
+      ],
+      "bBoxSW": [
+        0.104,
+        -1.0
+      ]
+    },
+    "timeSig9": {
+      "bBoxNE": [
+        1.548,
+        1.0
+      ],
+      "bBoxSW": [
+        0.084,
+        -1.0
+      ]
+    },
+    "timeSigCommon": {
+      "bBoxNE": [
+        1.664,
+        1.0
+      ],
+      "bBoxSW": [
+        -0.004,
+        -1.004
+      ]
+    },
+    "timeSigCutCommon": {
+      "bBoxNE": [
+        1.664,
+        1.54
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.536
+      ]
+    },
+    "timeSigPlus": {
+      "bBoxNE": [
+        1.288,
+        0.648
+      ],
+      "bBoxSW": [
+        0.004,
+        -0.636
+      ]
+    },
+    "timeSigPlusSmall": {
+      "bBoxNE": [
+        1.288,
+        0.648
+      ],
+      "bBoxSW": [
+        0.004,
+        -0.636
+      ]
+    },
+    "timeSigFractionalSlash": {
+      "bBoxNE": [
+        1.288,
+        0.756
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.76
+      ]
+    },
+    "timeSigEquals": {
+      "bBoxNE": [
+        1.2,
+        0.448
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.452
+      ]
+    },
+    "timeSigMinus": {
+      "bBoxNE": [
+        1.2,
+        0.1
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.096
+      ]
+    },
+    "timeSigMultiply": {
+      "bBoxNE": [
+        1.036,
+        0.52
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.512
+      ]
+    },
+    "timeSigParensLeftSmall": {
+      "bBoxNE": [
+        0.44,
+        0.996
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.004
+      ]
+    },
+    "timeSigParensRightSmall": {
+      "bBoxNE": [
+        0.44,
+        0.996
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.004
+      ]
+    },
+    "timeSigParensLeft": {
+      "bBoxNE": [
+        0.736,
+        1.964
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.956
+      ]
+    },
+    "timeSigParensRight": {
+      "bBoxNE": [
+        0.736,
+        1.964
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.956
+      ]
+    },
+    "timeSigFractionHalf": {
+      "bBoxNE": [
+        1.644,
+        1.9
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.056
+      ]
+    },
+    "timeSigX": {
+      "bBoxNE": [
+        1.524,
+        1.504
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.5
+      ]
+    },
+    "timeSigOpenPenderecki": {
+      "bBoxNE": [
+        3.384,
+        1.0
+      ],
+      "bBoxSW": [
+        -0.004,
+        -0.992
+      ]
+    },
+    "noteheadDoubleWhole": {
+      "bBoxNE": [
+        2.336,
+        0.576
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.584
+      ]
+    },
+    "noteheadDoubleWholeSquare": {
+      "bBoxNE": [
+        1.8,
+        0.724
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.724
+      ]
+    },
+    "noteheadWhole": {
+      "bBoxNE": [
+        1.752,
+        0.576
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.576
+      ]
+    },
+    "noteheadHalf": {
+      "bBoxNE": [
+        1.372,
+        0.592
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.592
+      ]
+    },
+    "noteheadBlack": {
+      "bBoxNE": [
+        1.292,
+        0.564
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.572
+      ]
+    },
+    "noteheadNull": {
+      "bBoxNE": [
+        0.0,
+        0.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "noteheadXDoubleWhole": {
+      "bBoxNE": [
+        2.184,
+        0.62
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.62
+      ]
+    },
+    "noteheadXWhole": {
+      "bBoxNE": [
+        1.508,
+        0.544
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.548
+      ]
+    },
+    "noteheadXHalf": {
+      "bBoxNE": [
+        1.336,
+        0.544
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.548
+      ]
+    },
+    "noteheadXBlack": {
+      "bBoxNE": [
+        1.188,
+        0.5
+      ],
+      "bBoxSW": [
+        0.008,
+        -0.5
+      ]
+    },
+    "noteheadXOrnate": {
+      "bBoxNE": [
+        1.076,
+        0.536
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.536
+      ]
+    },
+    "noteheadXOrnateEllipse": {
+      "bBoxNE": [
+        1.264,
+        0.676
+      ],
+      "bBoxSW": [
+        -0.268,
+        -0.676
+      ]
+    },
+    "noteheadPlusDoubleWhole": {
+      "bBoxNE": [
+        1.892,
+        0.62
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.62
+      ]
+    },
+    "noteheadPlusWhole": {
+      "bBoxNE": [
+        1.14,
+        0.5
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.5
+      ]
+    },
+    "noteheadPlusHalf": {
+      "bBoxNE": [
+        1.044,
+        0.5
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.5
+      ]
+    },
+    "noteheadPlusBlack": {
+      "bBoxNE": [
+        1.036,
+        0.536
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.496
+      ]
+    },
+    "noteheadCircleXDoubleWhole": {
+      "bBoxNE": [
+        1.688,
+        0.62
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.62
+      ]
+    },
+    "noteheadCircleXWhole": {
+      "bBoxNE": [
+        0.996,
+        0.5
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.5
+      ]
+    },
+    "noteheadCircleXHalf": {
+      "bBoxNE": [
+        1.0,
+        0.5
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.5
+      ]
+    },
+    "noteheadCircleX": {
+      "bBoxNE": [
+        0.996,
+        0.5
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.5
+      ]
+    },
+    "noteheadDoubleWholeWithX": {
+      "bBoxNE": [
+        2.388,
+        0.616
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.616
+      ]
+    },
+    "noteheadWholeWithX": {
+      "bBoxNE": [
+        1.68,
+        0.5
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.5
+      ]
+    },
+    "noteheadHalfWithX": {
+      "bBoxNE": [
+        1.176,
+        0.5
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.5
+      ]
+    },
+    "noteheadVoidWithX": {
+      "bBoxNE": [
+        1.156,
+        0.5
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.5
+      ]
+    },
+    "noteheadSquareWhite": {
+      "bBoxNE": [
+        1.064,
+        0.532
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.532
+      ]
+    },
+    "noteheadSquareBlack": {
+      "bBoxNE": [
+        1.064,
+        0.532
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.532
+      ]
+    },
+    "noteheadTriangleUpDoubleWhole": {
+      "bBoxNE": [
+        1.932,
+        0.62
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.62
+      ]
+    },
+    "noteheadTriangleUpWhole": {
+      "bBoxNE": [
+        1.276,
+        0.5
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.5
+      ]
+    },
+    "noteheadTriangleUpHalf": {
+      "bBoxNE": [
+        1.16,
+        0.504
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.504
+      ]
+    },
+    "noteheadTriangleUpWhite": {
+      "bBoxNE": [
+        1.16,
+        0.504
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.504
+      ]
+    },
+    "noteheadTriangleUpBlack": {
+      "bBoxNE": [
+        1.16,
+        0.504
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.504
+      ]
+    },
+    "noteheadTriangleLeftWhite": {
+      "bBoxNE": [
+        1.228,
+        0.522
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.512
+      ]
+    },
+    "noteheadTriangleLeftBlack": {
+      "bBoxNE": [
+        1.228,
+        0.522
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.512
+      ]
+    },
+    "noteheadTriangleRightWhite": {
+      "bBoxNE": [
+        1.228,
+        0.514
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.52
+      ]
+    },
+    "noteheadTriangleRightBlack": {
+      "bBoxNE": [
+        1.228,
+        0.514
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.52
+      ]
+    },
+    "noteheadTriangleDownDoubleWhole": {
+      "bBoxNE": [
+        1.932,
+        0.62
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.62
+      ]
+    },
+    "noteheadTriangleDownWhole": {
+      "bBoxNE": [
+        1.276,
+        0.5
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.5
+      ]
+    },
+    "noteheadTriangleDownHalf": {
+      "bBoxNE": [
+        1.16,
+        0.504
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.504
+      ]
+    },
+    "noteheadTriangleDownWhite": {
+      "bBoxNE": [
+        1.16,
+        0.504
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.504
+      ]
+    },
+    "noteheadTriangleDownBlack": {
+      "bBoxNE": [
+        1.16,
+        0.504
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.504
+      ]
+    },
+    "noteheadTriangleUpRightWhite": {
+      "bBoxNE": [
+        1.228,
+        0.52
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.514
+      ]
+    },
+    "noteheadTriangleUpRightBlack": {
+      "bBoxNE": [
+        1.228,
+        0.52
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.514
+      ]
+    },
+    "noteheadMoonWhite": {
+      "bBoxNE": [
+        1.46,
+        0.508
+      ],
+      "bBoxSW": [
+        0.004,
+        -0.504
+      ]
+    },
+    "noteheadMoonBlack": {
+      "bBoxNE": [
+        1.456,
+        0.508
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.504
+      ]
+    },
+    "noteheadTriangleRoundDownWhite": {
+      "bBoxNE": [
+        1.112,
+        0.5
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.5
+      ]
+    },
+    "noteheadTriangleRoundDownBlack": {
+      "bBoxNE": [
+        1.112,
+        0.5
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.5
+      ]
+    },
+    "noteheadParenthesis": {
+      "bBoxNE": [
+        1.472,
+        0.728
+      ],
+      "bBoxSW": [
+        -0.292,
+        -0.72
+      ]
+    },
+    "noteheadSlashedBlack1": {
+      "bBoxNE": [
+        1.516,
+        0.788
+      ],
+      "bBoxSW": [
+        -0.316,
+        -0.78
+      ]
+    },
+    "noteheadSlashedBlack2": {
+      "bBoxNE": [
+        1.516,
+        0.788
+      ],
+      "bBoxSW": [
+        -0.316,
+        -0.78
+      ]
+    },
+    "noteheadSlashedHalf1": {
+      "bBoxNE": [
+        1.516,
+        0.788
+      ],
+      "bBoxSW": [
+        -0.316,
+        -0.78
+      ]
+    },
+    "noteheadSlashedHalf2": {
+      "bBoxNE": [
+        1.516,
+        0.788
+      ],
+      "bBoxSW": [
+        -0.316,
+        -0.78
+      ]
+    },
+    "noteheadSlashedWhole1": {
+      "bBoxNE": [
+        1.516,
+        0.788
+      ],
+      "bBoxSW": [
+        -0.316,
+        -0.78
+      ]
+    },
+    "noteheadSlashedWhole2": {
+      "bBoxNE": [
+        1.744,
+        0.604
+      ],
+      "bBoxSW": [
+        -0.072,
+        -0.616
+      ]
+    },
+    "noteheadSlashedDoubleWhole1": {
+      "bBoxNE": [
+        2.384,
+        0.672
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.716
+      ]
+    },
+    "noteheadSlashedDoubleWhole2": {
+      "bBoxNE": [
+        2.384,
+        0.676
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.712
+      ]
+    },
+    "noteheadDiamondDoubleWhole": {
+      "bBoxNE": [
+        1.84,
+        0.74
+      ],
+      "bBoxSW": [
+        -0.124,
+        -0.744
+      ]
+    },
+    "noteheadDiamondWhole": {
+      "bBoxNE": [
+        1.245,
+        0.74
+      ],
+      "bBoxSW": [
+        0.001,
+        -0.744
+      ]
+    },
+    "noteheadDiamondHalf": {
+      "bBoxNE": [
+        1.064,
+        0.74
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.744
+      ]
+    },
+    "noteheadDiamondHalfWide": {
+      "bBoxNE": [
+        1.391,
+        0.74
+      ],
+      "bBoxSW": [
+        0.002,
+        -0.744
+      ]
+    },
+    "noteheadDiamondBlack": {
+      "bBoxNE": [
+        1.064,
+        0.74
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.744
+      ]
+    },
+    "noteheadDiamondBlackWide": {
+      "bBoxNE": [
+        1.396,
+        0.74
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.744
+      ]
+    },
+    "noteheadDiamondWhite": {
+      "bBoxNE": [
+        1.064,
+        0.744
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.74
+      ]
+    },
+    "noteheadDiamondWhiteWide": {
+      "bBoxNE": [
+        1.396,
+        0.744
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.74
+      ]
+    },
+    "noteheadDiamondDoubleWholeOld": {
+      "bBoxNE": [
+        1.84,
+        0.74
+      ],
+      "bBoxSW": [
+        -0.124,
+        -0.744
+      ]
+    },
+    "noteheadDiamondWholeOld": {
+      "bBoxNE": [
+        1.245,
+        0.74
+      ],
+      "bBoxSW": [
+        0.001,
+        -0.744
+      ]
+    },
+    "noteheadDiamondHalfOld": {
+      "bBoxNE": [
+        1.245,
+        0.744
+      ],
+      "bBoxSW": [
+        0.001,
+        -0.74
+      ]
+    },
+    "noteheadDiamondBlackOld": {
+      "bBoxNE": [
+        1.245,
+        0.74
+      ],
+      "bBoxSW": [
+        0.001,
+        -0.744
+      ]
+    },
+    "noteheadDiamondHalfFilled": {
+      "bBoxNE": [
+        1.156,
+        0.5
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.5
+      ]
+    },
+    "noteheadCircledBlack": {
+      "bBoxNE": [
+        1.308,
+        0.704
+      ],
+      "bBoxSW": [
+        -0.104,
+        -0.704
+      ]
+    },
+    "noteheadCircledHalf": {
+      "bBoxNE": [
+        1.308,
+        0.704
+      ],
+      "bBoxSW": [
+        -0.104,
+        -0.704
+      ]
+    },
+    "noteheadCircledWhole": {
+      "bBoxNE": [
+        1.308,
+        0.704
+      ],
+      "bBoxSW": [
+        -0.104,
+        -0.704
+      ]
+    },
+    "noteheadCircledDoubleWhole": {
+      "bBoxNE": [
+        2.412,
+        0.852
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.872
+      ]
+    },
+    "noteheadCircledBlackLarge": {
+      "bBoxNE": [
+        1.444,
+        0.84
+      ],
+      "bBoxSW": [
+        -0.244,
+        -0.84
+      ]
+    },
+    "noteheadCircledHalfLarge": {
+      "bBoxNE": [
+        1.444,
+        0.84
+      ],
+      "bBoxSW": [
+        -0.244,
+        -0.84
+      ]
+    },
+    "noteheadCircledWholeLarge": {
+      "bBoxNE": [
+        1.444,
+        0.84
+      ],
+      "bBoxSW": [
+        -0.244,
+        -0.84
+      ]
+    },
+    "noteheadCircledDoubleWholeLarge": {
+      "bBoxNE": [
+        2.216,
+        0.864
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.828
+      ]
+    },
+    "noteheadCircledXLarge": {
+      "bBoxNE": [
+        1.828,
+        0.912
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.912
+      ]
+    },
+    "noteheadLargeArrowUpDoubleWhole": {
+      "bBoxNE": [
+        2.204,
+        1.14
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.62
+      ]
+    },
+    "noteheadLargeArrowUpWhole": {
+      "bBoxNE": [
+        1.169,
+        0.508
+      ],
+      "bBoxSW": [
+        -0.002,
+        -0.52
+      ]
+    },
+    "noteheadLargeArrowUpHalf": {
+      "bBoxNE": [
+        1.169,
+        0.508
+      ],
+      "bBoxSW": [
+        -0.002,
+        -0.52
+      ]
+    },
+    "noteheadLargeArrowUpBlack": {
+      "bBoxNE": [
+        1.174,
+        0.519
+      ],
+      "bBoxSW": [
+        0.002,
+        -0.508
+      ]
+    },
+    "noteheadLargeArrowDownWhole": {
+      "bBoxNE": [
+        1.169,
+        0.508
+      ],
+      "bBoxSW": [
+        -0.002,
+        -0.518
+      ]
+    },
+    "noteheadLargeArrowDownHalf": {
+      "bBoxNE": [
+        1.169,
+        0.508
+      ],
+      "bBoxSW": [
+        -0.002,
+        -0.518
+      ]
+    },
+    "noteheadLargeArrowDownBlack": {
+      "bBoxNE": [
+        1.174,
+        0.52
+      ],
+      "bBoxSW": [
+        0.002,
+        -0.506
+      ]
+    },
+    "noteheadParenthesisLeft": {
+      "bBoxNE": [
+        0.436,
+        0.724
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.724
+      ]
+    },
+    "noteheadParenthesisRight": {
+      "bBoxNE": [
+        0.292,
+        0.724
+      ],
+      "bBoxSW": [
+        -0.144,
+        -0.724
+      ]
+    },
+    "noteheadSlashVerticalEnds": {
+      "bBoxNE": [
+        1.324,
+        0.82
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.8
+      ]
+    },
+    "noteheadSlashHorizontalEnds": {
+      "bBoxNE": [
+        1.404,
+        1.064
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.964
+      ]
+    },
+    "noteheadSlashWhiteWhole": {
+      "bBoxNE": [
+        4.272,
+        1.052
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.052
+      ]
+    },
+    "noteheadSlashWhiteHalf": {
+      "bBoxNE": [
+        3.472,
+        1.052
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.052
+      ]
+    },
+    "noteheadSlashDiamondWhite": {
+      "bBoxNE": [
+        1.936,
+        0.968
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.968
+      ]
+    },
+    "noteheadSlashVerticalEndsSmall": {
+      "bBoxNE": [
+        0.732,
+        0.496
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.504
+      ]
+    },
+    "noteheadSlashX": {
+      "bBoxNE": [
+        2.12,
+        1.0
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.0
+      ]
+    },
+    "noteheadSlashVerticalEndsMuted": {
+      "bBoxNE": [
+        1.512,
+        1.032
+      ],
+      "bBoxSW": [
+        -0.052,
+        -1.04
+      ]
+    },
+    "noteheadSlashHorizontalEndsMuted": {
+      "bBoxNE": [
+        2.12,
+        1.036
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.036
+      ]
+    },
+    "noteheadSlashWhiteMuted": {
+      "bBoxNE": [
+        3.12,
+        1.036
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.036
+      ]
+    },
+    "noteheadSlashWhiteDoubleWhole": {
+      "bBoxNE": [
+        4.644,
+        1.0
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.0
+      ]
+    },
+    "noteheadRoundBlackLarge": {
+      "bBoxNE": [
+        1.072,
+        0.536
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.536
+      ]
+    },
+    "noteheadRoundWhiteLarge": {
+      "bBoxNE": [
+        1.072,
+        0.536
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.54
+      ]
+    },
+    "noteheadRoundBlack": {
+      "bBoxNE": [
+        1.0,
+        0.5
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.5
+      ]
+    },
+    "noteheadRoundWhite": {
+      "bBoxNE": [
+        1.004,
+        0.5
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.5
+      ]
+    },
+    "noteheadSquareBlackLarge": {
+      "bBoxNE": [
+        1.064,
+        0.532
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.532
+      ]
+    },
+    "noteheadSquareBlackWhite": {
+      "bBoxNE": [
+        1.064,
+        0.532
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.532
+      ]
+    },
+    "noteDoubleWhole": {
+      "bBoxNE": [
+        2.336,
+        0.576
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.584
+      ]
+    },
+    "noteDoubleWholeSquare": {
+      "bBoxNE": [
+        1.8,
+        0.684
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.68
+      ]
+    },
+    "noteWhole": {
+      "bBoxNE": [
+        1.648,
+        0.52
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.52
+      ]
+    },
+    "noteHalfUp": {
+      "bBoxNE": [
+        1.416,
+        3.4
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.584
+      ]
+    },
+    "noteHalfDown": {
+      "bBoxNE": [
+        1.416,
+        0.584
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.4
+      ]
+    },
+    "noteQuarterUp": {
+      "bBoxNE": [
+        1.304,
+        3.4
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.564
+      ]
+    },
+    "noteQuarterDown": {
+      "bBoxNE": [
+        1.304,
+        0.564
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.4
+      ]
+    },
+    "note8thUp": {
+      "bBoxNE": [
+        2.3,
+        3.4
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.564
+      ]
+    },
+    "note8thDown": {
+      "bBoxNE": [
+        1.304,
+        0.564
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.4
+      ]
+    },
+    "note16thUp": {
+      "bBoxNE": [
+        2.3,
+        3.4
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.564
+      ]
+    },
+    "note16thDown": {
+      "bBoxNE": [
+        1.304,
+        0.564
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.4
+      ]
+    },
+    "note32ndUp": {
+      "bBoxNE": [
+        2.3,
+        3.932
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.564
+      ]
+    },
+    "note32ndDown": {
+      "bBoxNE": [
+        1.304,
+        0.564
+      ],
+      "bBoxSW": [
+        0.0,
+        -4.032
+      ]
+    },
+    "augmentationDot": {
+      "bBoxNE": [
+        0.496,
+        0.244
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.244
+      ]
+    },
+    "textBlackNoteShortStem": {
+      "bBoxNE": [
+        1.328,
+        2.752
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.564
+      ]
+    },
+    "textBlackNoteLongStem": {
+      "bBoxNE": [
+        1.328,
+        3.512
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.564
+      ]
+    },
+    "textBlackNoteFrac8thShortStem": {
+      "bBoxNE": [
+        1.368,
+        2.752
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.564
+      ]
+    },
+    "textBlackNoteFrac8thLongStem": {
+      "bBoxNE": [
+        1.368,
+        3.512
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.56
+      ]
+    },
+    "textBlackNoteFrac16thShortStem": {
+      "bBoxNE": [
+        1.368,
+        2.752
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.56
+      ]
+    },
+    "textBlackNoteFrac16thLongStem": {
+      "bBoxNE": [
+        1.368,
+        3.512
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.56
+      ]
+    },
+    "textBlackNoteFrac32ndLongStem": {
+      "bBoxNE": [
+        1.368,
+        3.512
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.56
+      ]
+    },
+    "textCont8thBeamShortStem": {
+      "bBoxNE": [
+        1.368,
+        2.752
+      ],
+      "bBoxSW": [
+        0.0,
+        2.252
+      ]
+    },
+    "textCont8thBeamLongStem": {
+      "bBoxNE": [
+        1.368,
+        3.512
+      ],
+      "bBoxSW": [
+        0.0,
+        3.012
+      ]
+    },
+    "textCont16thBeamShortStem": {
+      "bBoxNE": [
+        1.368,
+        2.752
+      ],
+      "bBoxSW": [
+        0.0,
+        1.504
+      ]
+    },
+    "textCont16thBeamLongStem": {
+      "bBoxNE": [
+        1.368,
+        3.512
+      ],
+      "bBoxSW": [
+        0.0,
+        2.264
+      ]
+    },
+    "textCont32ndBeamLongStem": {
+      "bBoxNE": [
+        1.368,
+        3.512
+      ],
+      "bBoxSW": [
+        0.0,
+        1.504
+      ]
+    },
+    "textAugmentationDot": {
+      "bBoxNE": [
+        0.4,
+        0.256
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.144
+      ]
+    },
+    "textTie": {
+      "bBoxNE": [
+        1.46,
+        -0.732
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.304
+      ]
+    },
+    "textTupletBracketStartShortStem": {
+      "bBoxNE": [
+        1.272,
+        3.876
+      ],
+      "bBoxSW": [
+        0.0,
+        3.052
+      ]
+    },
+    "textTuplet3ShortStem": {
+      "bBoxNE": [
+        0.94,
+        4.372
+      ],
+      "bBoxSW": [
+        0.0,
+        3.272
+      ]
+    },
+    "textTupletBracketEndShortStem": {
+      "bBoxNE": [
+        1.272,
+        3.94
+      ],
+      "bBoxSW": [
+        0.0,
+        3.116
+      ]
+    },
+    "textTupletBracketStartLongStem": {
+      "bBoxNE": [
+        1.272,
+        4.764
+      ],
+      "bBoxSW": [
+        0.0,
+        3.94
+      ]
+    },
+    "textTuplet3LongStem": {
+      "bBoxNE": [
+        0.94,
+        5.3
+      ],
+      "bBoxSW": [
+        0.0,
+        4.2
+      ]
+    },
+    "textTupletBracketEndLongStem": {
+      "bBoxNE": [
+        1.272,
+        4.764
+      ],
+      "bBoxSW": [
+        0.0,
+        3.94
+      ]
+    },
+    "tremolo1": {
+      "bBoxNE": [
+        0.68,
+        0.428
+      ],
+      "bBoxSW": [
+        -0.68,
+        -0.428
+      ]
+    },
+    "tremolo2": {
+      "bBoxNE": [
+        0.68,
+        0.82
+      ],
+      "bBoxSW": [
+        -0.68,
+        -0.82
+      ]
+    },
+    "tremolo3": {
+      "bBoxNE": [
+        0.68,
+        1.212
+      ],
+      "bBoxSW": [
+        -0.68,
+        -1.212
+      ]
+    },
+    "tremolo4": {
+      "bBoxNE": [
+        0.68,
+        1.604
+      ],
+      "bBoxSW": [
+        -0.68,
+        -1.604
+      ]
+    },
+    "tremoloFingered1": {
+      "bBoxNE": [
+        0.68,
+        0.428
+      ],
+      "bBoxSW": [
+        -0.68,
+        -0.428
+      ]
+    },
+    "tremoloFingered2": {
+      "bBoxNE": [
+        0.68,
+        0.82
+      ],
+      "bBoxSW": [
+        -0.68,
+        -0.82
+      ]
+    },
+    "tremoloFingered3": {
+      "bBoxNE": [
+        0.68,
+        1.212
+      ],
+      "bBoxSW": [
+        -0.68,
+        -1.212
+      ]
+    },
+    "tremoloFingered4": {
+      "bBoxNE": [
+        0.68,
+        1.604
+      ],
+      "bBoxSW": [
+        -0.68,
+        -1.604
+      ]
+    },
+    "tremoloFingered5": {
+      "bBoxNE": [
+        0.6,
+        1.868
+      ],
+      "bBoxSW": [
+        -0.604,
+        -1.856
+      ]
+    },
+    "buzzRoll": {
+      "bBoxNE": [
+        0.624,
+        0.464
+      ],
+      "bBoxSW": [
+        -0.62,
+        -0.464
+      ]
+    },
+    "tremoloDivisiDots2": {
+      "bBoxNE": [
+        1.0,
+        0.4
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "tremoloDivisiDots3": {
+      "bBoxNE": [
+        1.6,
+        0.4
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "tremoloDivisiDots4": {
+      "bBoxNE": [
+        2.2,
+        0.4
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "tremoloDivisiDots6": {
+      "bBoxNE": [
+        1.6,
+        1.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "flag8thUp": {
+      "bBoxNE": [
+        1.116,
+        0.076
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.912
+      ]
+    },
+    "flag8thDown": {
+      "bBoxNE": [
+        1.032,
+        2.503
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "flag16thUp": {
+      "bBoxNE": [
+        1.172,
+        0.076
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.918
+      ]
+    },
+    "flag16thDown": {
+      "bBoxNE": [
+        1.208,
+        3.779
+      ],
+      "bBoxSW": [
+        0.0,
+        0.004
+      ]
+    },
+    "flag32ndUp": {
+      "bBoxNE": [
+        1.168,
+        0.596
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.372
+      ]
+    },
+    "flag32ndDown": {
+      "bBoxNE": [
+        1.168,
+        3.168
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.8
+      ]
+    },
+    "flag64thUp": {
+      "bBoxNE": [
+        1.168,
+        1.372
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.388
+      ]
+    },
+    "flag64thDown": {
+      "bBoxNE": [
+        1.168,
+        3.2
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.56
+      ]
+    },
+    "flag128thUp": {
+      "bBoxNE": [
+        1.168,
+        2.212
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.328
+      ]
+    },
+    "flag128thDown": {
+      "bBoxNE": [
+        1.168,
+        3.196
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.344
+      ]
+    },
+    "flag256thUp": {
+      "bBoxNE": [
+        1.168,
+        2.956
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.36
+      ]
+    },
+    "flag256thDown": {
+      "bBoxNE": [
+        1.168,
+        3.196
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.12
+      ]
+    },
+    "flag512thUp": {
+      "bBoxNE": [
+        1.168,
+        3.732
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.384
+      ]
+    },
+    "flag512thDown": {
+      "bBoxNE": [
+        1.168,
+        3.196
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.92
+      ]
+    },
+    "flag1024thUp": {
+      "bBoxNE": [
+        1.168,
+        4.508
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.388
+      ]
+    },
+    "flag1024thDown": {
+      "bBoxNE": [
+        1.168,
+        3.188
+      ],
+      "bBoxSW": [
+        0.0,
+        -4.708
+      ]
+    },
+    "flagInternalUp": {
+      "bBoxNE": [
+        1.1,
+        0.04
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.052
+      ]
+    },
+    "flagInternalDown": {
+      "bBoxNE": [
+        1.1,
+        2.052
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.04
+      ]
+    },
+    "accidentalFlat": {
+      "bBoxNE": [
+        1.04,
+        2.06
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.747
+      ]
+    },
+    "accidentalNatural": {
+      "bBoxNE": [
+        0.912,
+        1.58
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.54
+      ]
+    },
+    "accidentalSharp": {
+      "bBoxNE": [
+        1.172,
+        1.648
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.556
+      ]
+    },
+    "accidentalDoubleSharp": {
+      "bBoxNE": [
+        1.037,
+        0.569
+      ],
+      "bBoxSW": [
+        0.007,
+        -0.534
+      ]
+    },
+    "accidentalDoubleFlat": {
+      "bBoxNE": [
+        1.72,
+        2.08
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.727
+      ]
+    },
+    "accidentalTripleSharp": {
+      "bBoxNE": [
+        2.172,
+        1.224
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.224
+      ]
+    },
+    "accidentalTripleFlat": {
+      "bBoxNE": [
+        2.5,
+        1.82
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.652
+      ]
+    },
+    "accidentalNaturalFlat": {
+      "bBoxNE": [
+        1.792,
+        1.82
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.36
+      ]
+    },
+    "accidentalNaturalSharp": {
+      "bBoxNE": [
+        1.924,
+        1.36
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.36
+      ]
+    },
+    "accidentalSharpSharp": {
+      "bBoxNE": [
+        2.068,
+        1.36
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.36
+      ]
+    },
+    "accidentalParensLeft": {
+      "bBoxNE": [
+        0.388,
+        0.856
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.856
+      ]
+    },
+    "accidentalParensRight": {
+      "bBoxNE": [
+        0.424,
+        0.856
+      ],
+      "bBoxSW": [
+        0.036,
+        -0.856
+      ]
+    },
+    "accidentalBracketLeft": {
+      "bBoxNE": [
+        0.344,
+        0.804
+      ],
+      "bBoxSW": [
+        -0.004,
+        -0.8
+      ]
+    },
+    "accidentalBracketRight": {
+      "bBoxNE": [
+        0.344,
+        0.804
+      ],
+      "bBoxSW": [
+        -0.004,
+        -0.8
+      ]
+    },
+    "accidentalQuarterToneFlatArrowUp": {
+      "bBoxNE": [
+        1.144,
+        2.3
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.66
+      ]
+    },
+    "accidentalThreeQuarterTonesFlatArrowDown": {
+      "bBoxNE": [
+        1.176,
+        1.82
+      ],
+      "bBoxSW": [
+        -0.004,
+        -1.332
+      ]
+    },
+    "accidentalQuarterToneSharpNaturalArrowUp": {
+      "bBoxNE": [
+        1.036,
+        1.796
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.516
+      ]
+    },
+    "accidentalQuarterToneFlatNaturalArrowDown": {
+      "bBoxNE": [
+        1.036,
+        1.516
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.796
+      ]
+    },
+    "accidentalThreeQuarterTonesSharpArrowUp": {
+      "bBoxNE": [
+        1.08,
+        2.312
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.472
+      ]
+    },
+    "accidentalQuarterToneSharpArrowDown": {
+      "bBoxNE": [
+        1.08,
+        1.472
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.312
+      ]
+    },
+    "accidentalFiveQuarterTonesSharpArrowUp": {
+      "bBoxNE": [
+        1.396,
+        1.368
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.572
+      ]
+    },
+    "accidentalThreeQuarterTonesSharpArrowDown": {
+      "bBoxNE": [
+        1.144,
+        0.572
+      ],
+      "bBoxSW": [
+        -0.264,
+        -1.368
+      ]
+    },
+    "accidentalThreeQuarterTonesFlatArrowUp": {
+      "bBoxNE": [
+        1.6,
+        2.296
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.652
+      ]
+    },
+    "accidentalFiveQuarterTonesFlatArrowDown": {
+      "bBoxNE": [
+        1.6,
+        1.82
+      ],
+      "bBoxSW": [
+        -0.228,
+        -1.348
+      ]
+    },
+    "accidentalQuarterToneFlatStein": {
+      "bBoxNE": [
+        0.92,
+        1.82
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.66
+      ]
+    },
+    "accidentalThreeQuarterTonesFlatZimmermann": {
+      "bBoxNE": [
+        1.544,
+        1.82
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.652
+      ]
+    },
+    "accidentalQuarterToneSharpStein": {
+      "bBoxNE": [
+        0.996,
+        1.46
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.46
+      ]
+    },
+    "accidentalThreeQuarterTonesSharpStein": {
+      "bBoxNE": [
+        1.3,
+        1.472
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.472
+      ]
+    },
+    "accidentalReversedFlatArrowUp": {
+      "bBoxNE": [
+        1.144,
+        2.3
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.66
+      ]
+    },
+    "accidentalReversedFlatArrowDown": {
+      "bBoxNE": [
+        1.176,
+        1.94
+      ],
+      "bBoxSW": [
+        -0.004,
+        -1.332
+      ]
+    },
+    "accidentalFilledReversedFlatArrowUp": {
+      "bBoxNE": [
+        1.144,
+        2.3
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.66
+      ]
+    },
+    "accidentalFilledReversedFlatArrowDown": {
+      "bBoxNE": [
+        1.176,
+        1.94
+      ],
+      "bBoxSW": [
+        -0.004,
+        -1.332
+      ]
+    },
+    "accidentalReversedFlatAndFlatArrowUp": {
+      "bBoxNE": [
+        1.544,
+        2.3
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.652
+      ]
+    },
+    "accidentalReversedFlatAndFlatArrowDown": {
+      "bBoxNE": [
+        1.544,
+        1.94
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.332
+      ]
+    },
+    "accidentalFilledReversedFlatAndFlat": {
+      "bBoxNE": [
+        1.544,
+        1.94
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.652
+      ]
+    },
+    "accidentalFilledReversedFlatAndFlatArrowUp": {
+      "bBoxNE": [
+        1.544,
+        2.3
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.652
+      ]
+    },
+    "accidentalFilledReversedFlatAndFlatArrowDown": {
+      "bBoxNE": [
+        1.544,
+        1.94
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.332
+      ]
+    },
+    "accidentalHalfSharpArrowUp": {
+      "bBoxNE": [
+        0.996,
+        1.812
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.46
+      ]
+    },
+    "accidentalHalfSharpArrowDown": {
+      "bBoxNE": [
+        0.996,
+        1.46
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.812
+      ]
+    },
+    "accidentalOneAndAHalfSharpsArrowUp": {
+      "bBoxNE": [
+        1.384,
+        2.312
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.472
+      ]
+    },
+    "accidentalOneAndAHalfSharpsArrowDown": {
+      "bBoxNE": [
+        1.384,
+        1.472
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.312
+      ]
+    },
+    "accidentalFlatOneArrowDown": {
+      "bBoxNE": [
+        1.176,
+        1.82
+      ],
+      "bBoxSW": [
+        -0.004,
+        -1.332
+      ]
+    },
+    "accidentalNaturalOneArrowDown": {
+      "bBoxNE": [
+        1.036,
+        1.516
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.796
+      ]
+    },
+    "accidentalSharpOneArrowDown": {
+      "bBoxNE": [
+        1.08,
+        1.472
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.312
+      ]
+    },
+    "accidentalFlatOneArrowUp": {
+      "bBoxNE": [
+        1.144,
+        2.3
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.66
+      ]
+    },
+    "accidentalNaturalOneArrowUp": {
+      "bBoxNE": [
+        1.036,
+        1.796
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.516
+      ]
+    },
+    "accidentalBuyukMucennebFlat": {
+      "bBoxNE": [
+        1.32,
+        1.94
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.66
+      ]
+    },
+    "accidentalKucukMucennebFlat": {
+      "bBoxNE": [
+        0.92,
+        1.94
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.66
+      ]
+    },
+    "accidentalBakiyeFlat": {
+      "bBoxNE": [
+        1.32,
+        1.94
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.66
+      ]
+    },
+    "accidentalKomaFlat": {
+      "bBoxNE": [
+        0.92,
+        1.94
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.66
+      ]
+    },
+    "accidentalKomaSharp": {
+      "bBoxNE": [
+        0.996,
+        1.46
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.46
+      ]
+    },
+    "articAccentAbove": {
+      "bBoxNE": [
+        1.604,
+        0.879
+      ],
+      "bBoxSW": [
+        0.001,
+        0.0
+      ]
+    },
+    "articAccentBelow": {
+      "bBoxNE": [
+        1.604,
+        0.0
+      ],
+      "bBoxSW": [
+        0.001,
+        -0.879
+      ]
+    },
+    "articStaccatoAbove": {
+      "bBoxNE": [
+        0.496,
+        0.496
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "articStaccatoBelow": {
+      "bBoxNE": [
+        0.496,
+        0.0
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.496
+      ]
+    },
+    "articTenutoAbove": {
+      "bBoxNE": [
+        1.2,
+        0.224
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "articTenutoBelow": {
+      "bBoxNE": [
+        1.2,
+        0.0
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.224
+      ]
+    },
+    "articStaccatissimoAbove": {
+      "bBoxNE": [
+        0.256,
+        0.916
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.084
+      ]
+    },
+    "articStaccatissimoBelow": {
+      "bBoxNE": [
+        0.256,
+        0.084
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.916
+      ]
+    },
+    "articStaccatissimoWedgeAbove": {
+      "bBoxNE": [
+        0.471,
+        0.879
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.1
+      ]
+    },
+    "articStaccatissimoWedgeBelow": {
+      "bBoxNE": [
+        0.472,
+        0.1
+      ],
+      "bBoxSW": [
+        0.002,
+        -0.879
+      ]
+    },
+    "articStaccatissimoStrokeAbove": {
+      "bBoxNE": [
+        0.124,
+        0.916
+      ],
+      "bBoxSW": [
+        0.0,
+        0.004
+      ]
+    },
+    "articStaccatissimoStrokeBelow": {
+      "bBoxNE": [
+        0.124,
+        0.0
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.912
+      ]
+    },
+    "articMarcatoAbove": {
+      "bBoxNE": [
+        1.172,
+        1.2
+      ],
+      "bBoxSW": [
+        0.004,
+        -0.056
+      ]
+    },
+    "articMarcatoBelow": {
+      "bBoxNE": [
+        1.168,
+        0.04
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.216
+      ]
+    },
+    "articMarcatoStaccatoAbove": {
+      "bBoxNE": [
+        1.168,
+        1.2
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.168
+      ]
+    },
+    "articMarcatoStaccatoBelow": {
+      "bBoxNE": [
+        1.168,
+        0.168
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.2
+      ]
+    },
+    "articAccentStaccatoAbove": {
+      "bBoxNE": [
+        1.404,
+        1.312
+      ],
+      "bBoxSW": [
+        0.001,
+        -0.192
+      ]
+    },
+    "articAccentStaccatoBelow": {
+      "bBoxNE": [
+        1.404,
+        0.22
+      ],
+      "bBoxSW": [
+        0.001,
+        -1.316
+      ]
+    },
+    "articTenutoStaccatoAbove": {
+      "bBoxNE": [
+        1.2,
+        0.744
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.22
+      ]
+    },
+    "articTenutoStaccatoBelow": {
+      "bBoxNE": [
+        1.2,
+        0.22
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.744
+      ]
+    },
+    "articTenutoAccentAbove": {
+      "bBoxNE": [
+        1.404,
+        1.28
+      ],
+      "bBoxSW": [
+        0.001,
+        0.0
+      ]
+    },
+    "articTenutoAccentBelow": {
+      "bBoxNE": [
+        1.404,
+        0.0
+      ],
+      "bBoxSW": [
+        0.001,
+        -1.316
+      ]
+    },
+    "articStressAbove": {
+      "bBoxNE": [
+        0.563,
+        0.772
+      ],
+      "bBoxSW": [
+        -0.008,
+        0.013
+      ]
+    },
+    "articStressBelow": {
+      "bBoxNE": [
+        0.563,
+        0.787
+      ],
+      "bBoxSW": [
+        -0.008,
+        0.024
+      ]
+    },
+    "articUnstressAbove": {
+      "bBoxNE": [
+        1.144,
+        0.532
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "articUnstressBelow": {
+      "bBoxNE": [
+        1.144,
+        0.004
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.528
+      ]
+    },
+    "fermataAbove": {
+      "bBoxNE": [
+        2.4,
+        1.272
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.204
+      ]
+    },
+    "fermataBelow": {
+      "bBoxNE": [
+        2.4,
+        0.204
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.272
+      ]
+    },
+    "fermataVeryShortAbove": {
+      "bBoxNE": [
+        3.336,
+        1.716
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.004
+      ]
+    },
+    "fermataVeryShortBelow": {
+      "bBoxNE": [
+        3.336,
+        0.0
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.72
+      ]
+    },
+    "fermataShortAbove": {
+      "bBoxNE": [
+        3.336,
+        1.636
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.2
+      ]
+    },
+    "fermataShortBelow": {
+      "bBoxNE": [
+        3.336,
+        0.2
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.636
+      ]
+    },
+    "fermataLongAbove": {
+      "bBoxNE": [
+        2.536,
+        1.44
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.204
+      ]
+    },
+    "fermataLongBelow": {
+      "bBoxNE": [
+        2.536,
+        0.204
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.44
+      ]
+    },
+    "fermataVeryLongAbove": {
+      "bBoxNE": [
+        2.568,
+        1.676
+      ],
+      "bBoxSW": [
+        0.032,
+        0.028
+      ]
+    },
+    "fermataVeryLongBelow": {
+      "bBoxNE": [
+        2.568,
+        0.008
+      ],
+      "bBoxSW": [
+        0.032,
+        -1.64
+      ]
+    },
+    "fermataLongHenzeAbove": {
+      "bBoxNE": [
+        2.4,
+        1.272
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.204
+      ]
+    },
+    "fermataLongHenzeBelow": {
+      "bBoxNE": [
+        2.4,
+        0.204
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.272
+      ]
+    },
+    "breathMarkComma": {
+      "bBoxNE": [
+        0.856,
+        1.672
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "breathMarkTick": {
+      "bBoxNE": [
+        1.872,
+        1.968
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "breathMarkUpbow": {
+      "bBoxNE": [
+        0.696,
+        1.62
+      ],
+      "bBoxSW": [
+        0.008,
+        0.008
+      ]
+    },
+    "caesura": {
+      "bBoxNE": [
+        1.792,
+        2.048
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "caesuraThick": {
+      "bBoxNE": [
+        2.652,
+        2.128
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "caesuraShort": {
+      "bBoxNE": [
+        0.744,
+        2.132
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "caesuraCurved": {
+      "bBoxNE": [
+        1.492,
+        2.12
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "breathMarkSalzedo": {
+      "bBoxNE": [
+        2.112,
+        1.732
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "curlewSign": {
+      "bBoxNE": [
+        2.808,
+        0.956
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "caesuraSingleStroke": {
+      "bBoxNE": [
+        1.192,
+        2.048
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "restMaxima": {
+      "bBoxNE": [
+        1.524,
+        1.0
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.996
+      ]
+    },
+    "restLonga": {
+      "bBoxNE": [
+        0.5,
+        1.0
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.996
+      ]
+    },
+    "restDoubleWhole": {
+      "bBoxNE": [
+        0.7,
+        1.004
+      ],
+      "bBoxSW": [
+        -0.06,
+        0.0
+      ]
+    },
+    "restWhole": {
+      "bBoxNE": [
+        1.46,
+        0.004
+      ],
+      "bBoxSW": [
+        -0.06,
+        -0.584
+      ]
+    },
+    "restHalf": {
+      "bBoxNE": [
+        1.356,
+        0.588
+      ],
+      "bBoxSW": [
+        -0.06,
+        0.0
+      ]
+    },
+    "restQuarter": {
+      "bBoxNE": [
+        0.938,
+        1.535
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.164
+      ]
+    },
+    "rest8th": {
+      "bBoxNE": [
+        1.137,
+        0.816
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.076
+      ]
+    },
+    "rest16th": {
+      "bBoxNE": [
+        1.389,
+        0.795
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.124
+      ]
+    },
+    "rest32nd": {
+      "bBoxNE": [
+        1.52,
+        1.808
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.028
+      ]
+    },
+    "rest64th": {
+      "bBoxNE": [
+        1.728,
+        1.8
+      ],
+      "bBoxSW": [
+        0.004,
+        -3.024
+      ]
+    },
+    "rest128th": {
+      "bBoxNE": [
+        1.924,
+        2.796
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.016
+      ]
+    },
+    "rest256th": {
+      "bBoxNE": [
+        2.124,
+        2.764
+      ],
+      "bBoxSW": [
+        0.0,
+        -4.032
+      ]
+    },
+    "rest512th": {
+      "bBoxNE": [
+        2.324,
+        3.748
+      ],
+      "bBoxSW": [
+        0.0,
+        -4.032
+      ]
+    },
+    "rest1024th": {
+      "bBoxNE": [
+        2.524,
+        4.736
+      ],
+      "bBoxSW": [
+        0.0,
+        -4.032
+      ]
+    },
+    "restHBar": {
+      "bBoxNE": [
+        3.128,
+        1.044
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.084
+      ]
+    },
+    "restHBarLeft": {
+      "bBoxNE": [
+        1.5,
+        1.048
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.08
+      ]
+    },
+    "restHBarMiddle": {
+      "bBoxNE": [
+        1.42,
+        0.384
+      ],
+      "bBoxSW": [
+        -0.108,
+        -0.416
+      ]
+    },
+    "restHBarRight": {
+      "bBoxNE": [
+        1.5,
+        1.048
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.08
+      ]
+    },
+    "restQuarterOld": {
+      "bBoxNE": [
+        1.116,
+        0.82
+      ],
+      "bBoxSW": [
+        -0.008,
+        -1.02
+      ]
+    },
+    "restDoubleWholeLegerLine": {
+      "bBoxNE": [
+        1.176,
+        1.056
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.1
+      ]
+    },
+    "restWholeLegerLine": {
+      "bBoxNE": [
+        1.596,
+        0.08
+      ],
+      "bBoxSW": [
+        -0.468,
+        -0.54
+      ]
+    },
+    "restHalfLegerLine": {
+      "bBoxNE": [
+        1.596,
+        0.568
+      ],
+      "bBoxSW": [
+        -0.468,
+        -0.052
+      ]
+    },
+    "restQuarterZ": {
+      "bBoxNE": [
+        1.396,
+        0.904
+      ],
+      "bBoxSW": [
+        0.112,
+        -0.9
+      ]
+    },
+    "repeat1Bar": {
+      "bBoxNE": [
+        1.892,
+        0.968
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.06
+      ]
+    },
+    "repeat2Bars": {
+      "bBoxNE": [
+        2.736,
+        0.968
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.06
+      ]
+    },
+    "repeat4Bars": {
+      "bBoxNE": [
+        4.928,
+        1.116
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.0
+      ]
+    },
+    "repeatBarUpperDot": {
+      "bBoxNE": [
+        0.5,
+        0.8
+      ],
+      "bBoxSW": [
+        0.0,
+        0.3
+      ]
+    },
+    "repeatBarSlash": {
+      "bBoxNE": [
+        1.892,
+        1.016
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.012
+      ]
+    },
+    "repeatBarLowerDot": {
+      "bBoxNE": [
+        0.5,
+        -0.196
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.696
+      ]
+    },
+    "ottava": {
+      "bBoxNE": [
+        1.66,
+        1.948
+      ],
+      "bBoxSW": [
+        -0.04,
+        -0.04
+      ]
+    },
+    "ottavaAlta": {
+      "bBoxNE": [
+        3.236,
+        1.948
+      ],
+      "bBoxSW": [
+        -0.04,
+        -0.04
+      ]
+    },
+    "ottavaBassa": {
+      "bBoxNE": [
+        3.02,
+        1.948
+      ],
+      "bBoxSW": [
+        -0.04,
+        -0.04
+      ]
+    },
+    "ottavaBassaBa": {
+      "bBoxNE": [
+        2.952,
+        1.948
+      ],
+      "bBoxSW": [
+        -0.04,
+        -0.04
+      ]
+    },
+    "quindicesima": {
+      "bBoxNE": [
+        2.156,
+        1.64
+      ],
+      "bBoxSW": [
+        -0.04,
+        -0.016
+      ]
+    },
+    "quindicesimaAlta": {
+      "bBoxNE": [
+        4.108,
+        1.64
+      ],
+      "bBoxSW": [
+        -0.04,
+        -0.016
+      ]
+    },
+    "quindicesimaBassa": {
+      "bBoxNE": [
+        4.108,
+        1.64
+      ],
+      "bBoxSW": [
+        -0.04,
+        -0.016
+      ]
+    },
+    "ventiduesima": {
+      "bBoxNE": [
+        2.644,
+        1.64
+      ],
+      "bBoxSW": [
+        -0.012,
+        -0.052
+      ]
+    },
+    "ventiduesimaAlta": {
+      "bBoxNE": [
+        4.708,
+        1.656
+      ],
+      "bBoxSW": [
+        -0.012,
+        -0.052
+      ]
+    },
+    "ventiduesimaBassa": {
+      "bBoxNE": [
+        4.508,
+        1.64
+      ],
+      "bBoxSW": [
+        -0.012,
+        -0.052
+      ]
+    },
+    "octaveParensLeft": {
+      "bBoxNE": [
+        0.416,
+        2.196
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.116
+      ]
+    },
+    "octaveParensRight": {
+      "bBoxNE": [
+        0.416,
+        2.196
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.116
+      ]
+    },
+    "ottavaBassaVb": {
+      "bBoxNE": [
+        2.948,
+        1.948
+      ],
+      "bBoxSW": [
+        -0.04,
+        -0.04
+      ]
+    },
+    "quindicesimaBassaMb": {
+      "bBoxNE": [
+        3.968,
+        1.64
+      ],
+      "bBoxSW": [
+        -0.04,
+        -0.02
+      ]
+    },
+    "ventiduesimaBassaMb": {
+      "bBoxNE": [
+        4.448,
+        1.64
+      ],
+      "bBoxSW": [
+        -0.012,
+        -0.052
+      ]
+    },
+    "octaveBassa": {
+      "bBoxNE": [
+        4.0,
+        1.1
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.024
+      ]
+    },
+    "dynamicPiano": {
+      "bBoxNE": [
+        1.508,
+        1.012
+      ],
+      "bBoxSW": [
+        -0.412,
+        -0.62
+      ]
+    },
+    "dynamicMezzo": {
+      "bBoxNE": [
+        1.776,
+        0.984
+      ],
+      "bBoxSW": [
+        0.036,
+        -0.04
+      ]
+    },
+    "dynamicForte": {
+      "bBoxNE": [
+        1.556,
+        1.624
+      ],
+      "bBoxSW": [
+        -0.492,
+        -0.592
+      ]
+    },
+    "dynamicRinforzando": {
+      "bBoxNE": [
+        1.036,
+        0.916
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "dynamicSforzando": {
+      "bBoxNE": [
+        0.884,
+        1.016
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.032
+      ]
+    },
+    "dynamicZ": {
+      "bBoxNE": [
+        1.1,
+        0.988
+      ],
+      "bBoxSW": [
+        0.008,
+        -0.048
+      ]
+    },
+    "dynamicNiente": {
+      "bBoxNE": [
+        1.152,
+        0.916
+      ],
+      "bBoxSW": [
+        0.008,
+        -0.024
+      ]
+    },
+    "dynamicPPPPPP": {
+      "bBoxNE": [
+        8.276,
+        1.016
+      ],
+      "bBoxSW": [
+        -0.32,
+        -0.652
+      ]
+    },
+    "dynamicPPPPP": {
+      "bBoxNE": [
+        6.928,
+        1.016
+      ],
+      "bBoxSW": [
+        -0.316,
+        -0.652
+      ]
+    },
+    "dynamicPPPP": {
+      "bBoxNE": [
+        5.576,
+        1.016
+      ],
+      "bBoxSW": [
+        -0.32,
+        -0.652
+      ]
+    },
+    "dynamicPPP": {
+      "bBoxNE": [
+        4.604,
+        1.012
+      ],
+      "bBoxSW": [
+        -0.372,
+        -0.62
+      ]
+    },
+    "dynamicPP": {
+      "bBoxNE": [
+        3.076,
+        1.012
+      ],
+      "bBoxSW": [
+        -0.372,
+        -0.62
+      ]
+    },
+    "dynamicMP": {
+      "bBoxNE": [
+        3.14,
+        1.016
+      ],
+      "bBoxSW": [
+        -0.1,
+        -0.652
+      ]
+    },
+    "dynamicMF": {
+      "bBoxNE": [
+        3.052,
+        1.6
+      ],
+      "bBoxSW": [
+        -0.1,
+        -0.688
+      ]
+    },
+    "dynamicPF": {
+      "bBoxNE": [
+        3.04,
+        1.6
+      ],
+      "bBoxSW": [
+        -0.408,
+        -0.688
+      ]
+    },
+    "dynamicFF": {
+      "bBoxNE": [
+        2.644,
+        1.624
+      ],
+      "bBoxSW": [
+        -0.492,
+        -0.592
+      ]
+    },
+    "dynamicFFF": {
+      "bBoxNE": [
+        3.732,
+        1.624
+      ],
+      "bBoxSW": [
+        -0.492,
+        -0.592
+      ]
+    },
+    "dynamicFFFF": {
+      "bBoxNE": [
+        4.788,
+        1.6
+      ],
+      "bBoxSW": [
+        -0.228,
+        -0.688
+      ]
+    },
+    "dynamicFFFFF": {
+      "bBoxNE": [
+        5.872,
+        1.6
+      ],
+      "bBoxSW": [
+        -0.176,
+        -0.688
+      ]
+    },
+    "dynamicFFFFFF": {
+      "bBoxNE": [
+        6.948,
+        1.6
+      ],
+      "bBoxSW": [
+        -0.132,
+        -0.688
+      ]
+    },
+    "dynamicFortePiano": {
+      "bBoxNE": [
+        2.652,
+        1.6
+      ],
+      "bBoxSW": [
+        -0.392,
+        -0.688
+      ]
+    },
+    "dynamicForzando": {
+      "bBoxNE": [
+        2.116,
+        1.632
+      ],
+      "bBoxSW": [
+        -0.448,
+        -0.656
+      ]
+    },
+    "dynamicSforzando1": {
+      "bBoxNE": [
+        2.44,
+        1.632
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.656
+      ]
+    },
+    "dynamicSforzandoPiano": {
+      "bBoxNE": [
+        3.528,
+        1.628
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.66
+      ]
+    },
+    "dynamicSforzandoPianissimo": {
+      "bBoxNE": [
+        4.88,
+        1.628
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.66
+      ]
+    },
+    "dynamicSforzato": {
+      "bBoxNE": [
+        3.048,
+        1.632
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.656
+      ]
+    },
+    "dynamicSforzatoPiano": {
+      "bBoxNE": [
+        4.548,
+        1.632
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.656
+      ]
+    },
+    "dynamicSforzatoFF": {
+      "bBoxNE": [
+        4.112,
+        1.632
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.656
+      ]
+    },
+    "dynamicRinforzando1": {
+      "bBoxNE": [
+        2.64,
+        1.632
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.656
+      ]
+    },
+    "dynamicRinforzando2": {
+      "bBoxNE": [
+        3.276,
+        1.632
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.656
+      ]
+    },
+    "dynamicCrescendoHairpin": {
+      "bBoxNE": [
+        3.18,
+        0.576
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.576
+      ]
+    },
+    "dynamicDiminuendoHairpin": {
+      "bBoxNE": [
+        3.18,
+        0.576
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.576
+      ]
+    },
+    "dynamicMessaDiVoce": {
+      "bBoxNE": [
+        5.316,
+        0.548
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.548
+      ]
+    },
+    "dynamicNienteForHairpin": {
+      "bBoxNE": [
+        0.736,
+        0.368
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.368
+      ]
+    },
+    "dynamicHairpinParenthesisLeft": {
+      "bBoxNE": [
+        0.844,
+        1.764
+      ],
+      "bBoxSW": [
+        -0.098,
+        -1.06
+      ]
+    },
+    "dynamicHairpinParenthesisRight": {
+      "bBoxNE": [
+        0.465,
+        1.76
+      ],
+      "bBoxSW": [
+        -0.476,
+        -1.068
+      ]
+    },
+    "dynamicHairpinBracketLeft": {
+      "bBoxNE": [
+        0.46,
+        1.572
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.908
+      ]
+    },
+    "dynamicHairpinBracketRight": {
+      "bBoxNE": [
+        0.492,
+        1.572
+      ],
+      "bBoxSW": [
+        0.032,
+        -0.908
+      ]
+    },
+    "dynamicCombinedSeparatorColon": {
+      "bBoxNE": [
+        0.564,
+        0.916
+      ],
+      "bBoxSW": [
+        0.12,
+        0.076
+      ]
+    },
+    "dynamicCombinedSeparatorHyphen": {
+      "bBoxNE": [
+        0.992,
+        0.572
+      ],
+      "bBoxSW": [
+        0.12,
+        0.428
+      ]
+    },
+    "dynamicCombinedSeparatorSpace": {
+      "bBoxNE": [
+        0.0,
+        0.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "dynamicCombinedSeparatorSlash": {
+      "bBoxNE": [
+        1.044,
+        2.148
+      ],
+      "bBoxSW": [
+        -0.152,
+        -0.592
+      ]
+    },
+    "lyricsElisionNarrow": {
+      "bBoxNE": [
+        1.0,
+        0.024
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.28
+      ]
+    },
+    "lyricsElision": {
+      "bBoxNE": [
+        1.504,
+        0.032
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.4
+      ]
+    },
+    "lyricsElisionWide": {
+      "bBoxNE": [
+        2.0,
+        0.032
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.492
+      ]
+    },
+    "lyricsHyphenBaseline": {
+      "bBoxNE": [
+        1.168,
+        0.14
+      ],
+      "bBoxSW": [
+        0.16,
+        -0.136
+      ]
+    },
+    "lyricsHyphenBaselineNonBreaking": {
+      "bBoxNE": [
+        1.168,
+        0.14
+      ],
+      "bBoxSW": [
+        0.16,
+        -0.136
+      ]
+    },
+    "lyricsTextRepeat": {
+      "bBoxNE": [
+        1.616,
+        1.612
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "graceNoteAcciaccaturaStemUp": {
+      "bBoxNE": [
+        1.86,
+        2.3
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.38
+      ]
+    },
+    "graceNoteAcciaccaturaStemDown": {
+      "bBoxNE": [
+        1.196,
+        0.38
+      ],
+      "bBoxSW": [
+        -0.424,
+        -2.328
+      ]
+    },
+    "graceNoteAppoggiaturaStemUp": {
+      "bBoxNE": [
+        1.528,
+        2.3
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.38
+      ]
+    },
+    "graceNoteAppoggiaturaStemDown": {
+      "bBoxNE": [
+        0.816,
+        0.38
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.3
+      ]
+    },
+    "graceNoteSlashStemUp": {
+      "bBoxNE": [
+        2.02,
+        1.604
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "graceNoteSlashStemDown": {
+      "bBoxNE": [
+        2.02,
+        0.0
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.604
+      ]
+    },
+    "ornamentTrill": {
+      "bBoxNE": [
+        2.004,
+        1.572
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.024
+      ]
+    },
+    "ornamentTurn": {
+      "bBoxNE": [
+        2.404,
+        0.54
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.54
+      ]
+    },
+    "ornamentTurnInverted": {
+      "bBoxNE": [
+        2.404,
+        0.54
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.54
+      ]
+    },
+    "ornamentTurnSlash": {
+      "bBoxNE": [
+        2.404,
+        0.84
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.84
+      ]
+    },
+    "ornamentTurnUp": {
+      "bBoxNE": [
+        1.08,
+        1.204
+      ],
+      "bBoxSW": [
+        -0.004,
+        -1.204
+      ]
+    },
+    "ornamentTurnUpS": {
+      "bBoxNE": [
+        1.088,
+        1.2
+      ],
+      "bBoxSW": [
+        0.004,
+        -1.2
+      ]
+    },
+    "ornamentShortTrill": {
+      "bBoxNE": [
+        2.308,
+        1.052
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "ornamentMordent": {
+      "bBoxNE": [
+        2.308,
+        1.36
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.32
+      ]
+    },
+    "ornamentTremblement": {
+      "bBoxNE": [
+        3.288,
+        1.052
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "ornamentHaydn": {
+      "bBoxNE": [
+        2.108,
+        1.052
+      ],
+      "bBoxSW": [
+        -0.0,
+        0.036
+      ]
+    },
+    "ornamentPortDeVoixV": {
+      "bBoxNE": [
+        1.464,
+        2.032
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "ornamentRightFacingHalfCircle": {
+      "bBoxNE": [
+        0.64,
+        1.892
+      ],
+      "bBoxSW": [
+        0.004,
+        0.004
+      ]
+    },
+    "ornamentLeftFacingHalfCircle": {
+      "bBoxNE": [
+        0.632,
+        1.892
+      ],
+      "bBoxSW": [
+        -0.004,
+        0.004
+      ]
+    },
+    "ornamentRightFacingHook": {
+      "bBoxNE": [
+        0.868,
+        1.896
+      ],
+      "bBoxSW": [
+        0.004,
+        0.008
+      ]
+    },
+    "ornamentLeftFacingHook": {
+      "bBoxNE": [
+        0.88,
+        1.9
+      ],
+      "bBoxSW": [
+        0.016,
+        0.012
+      ]
+    },
+    "ornamentHookBeforeNote": {
+      "bBoxNE": [
+        1.492,
+        1.42
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "ornamentHookAfterNote": {
+      "bBoxNE": [
+        1.996,
+        1.34
+      ],
+      "bBoxSW": [
+        0.004,
+        0.024
+      ]
+    },
+    "ornamentUpCurve": {
+      "bBoxNE": [
+        1.344,
+        0.076
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.548
+      ]
+    },
+    "ornamentDownCurve": {
+      "bBoxNE": [
+        1.344,
+        0.548
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.076
+      ]
+    },
+    "ornamentShortObliqueLineBeforeNote": {
+      "bBoxNE": [
+        0.792,
+        1.2
+      ],
+      "bBoxSW": [
+        0.004,
+        -0.004
+      ]
+    },
+    "ornamentShortObliqueLineAfterNote": {
+      "bBoxNE": [
+        0.792,
+        1.204
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.004
+      ]
+    },
+    "ornamentObliqueLineBeforeNote": {
+      "bBoxNE": [
+        1.256,
+        1.904
+      ],
+      "bBoxSW": [
+        0.004,
+        -0.004
+      ]
+    },
+    "ornamentObliqueLineAfterNote": {
+      "bBoxNE": [
+        1.252,
+        1.904
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.004
+      ]
+    },
+    "ornamentDoubleObliqueLinesBeforeNote": {
+      "bBoxNE": [
+        2.072,
+        1.9
+      ],
+      "bBoxSW": [
+        -0.004,
+        -0.004
+      ]
+    },
+    "ornamentDoubleObliqueLinesAfterNote": {
+      "bBoxNE": [
+        2.076,
+        1.9
+      ],
+      "bBoxSW": [
+        0.0,
+        0.004
+      ]
+    },
+    "ornamentObliqueLineHorizBeforeNote": {
+      "bBoxNE": [
+        1.944,
+        0.5
+      ],
+      "bBoxSW": [
+        0.0,
+        0.004
+      ]
+    },
+    "ornamentObliqueLineHorizAfterNote": {
+      "bBoxNE": [
+        1.944,
+        0.5
+      ],
+      "bBoxSW": [
+        0.0,
+        0.004
+      ]
+    },
+    "ornamentComma": {
+      "bBoxNE": [
+        0.48,
+        0.94
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "ornamentShake3": {
+      "bBoxNE": [
+        0.972,
+        1.06
+      ],
+      "bBoxSW": [
+        -0.076,
+        0.012
+      ]
+    },
+    "ornamentVerticalLine": {
+      "bBoxNE": [
+        0.108,
+        1.12
+      ],
+      "bBoxSW": [
+        0.012,
+        0.0
+      ]
+    },
+    "ornamentShakeMuffat1": {
+      "bBoxNE": [
+        0.872,
+        1.892
+      ],
+      "bBoxSW": [
+        0.0,
+        0.256
+      ]
+    },
+    "glissandoUp": {
+      "bBoxNE": [
+        4.36,
+        4.424
+      ],
+      "bBoxSW": [
+        0.112,
+        0.008
+      ]
+    },
+    "glissandoDown": {
+      "bBoxNE": [
+        4.304,
+        4.428
+      ],
+      "bBoxSW": [
+        0.056,
+        0.012
+      ]
+    },
+    "ornamentSchleifer": {
+      "bBoxNE": [
+        4.328,
+        2.34
+      ],
+      "bBoxSW": [
+        0.016,
+        0.0
+      ]
+    },
+    "ornamentPinceCouperin": {
+      "bBoxNE": [
+        2.344,
+        1.884
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "ornamentTremblementCouperin": {
+      "bBoxNE": [
+        2.316,
+        0.604
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "ornamentZigZagLineWithRightEnd": {
+      "bBoxNE": [
+        1.136,
+        0.256
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.256
+      ]
+    },
+    "ornamentPrecompSlide": {
+      "bBoxNE": [
+        3.732,
+        1.352
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "ornamentPrecompDescendingSlide": {
+      "bBoxNE": [
+        5.092,
+        1.052
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.012
+      ]
+    },
+    "ornamentPrecompAppoggTrill": {
+      "bBoxNE": [
+        3.432,
+        1.884
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "ornamentPrecompAppoggTrillSuffix": {
+      "bBoxNE": [
+        2.7,
+        2.296
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "ornamentPrecompTurnTrillDAnglebert": {
+      "bBoxNE": [
+        5.132,
+        2.24
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "ornamentPrecompSlideTrillDAnglebert": {
+      "bBoxNE": [
+        3.532,
+        1.052
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.244
+      ]
+    },
+    "ornamentPrecompSlideTrillMarpurg": {
+      "bBoxNE": [
+        3.548,
+        2.196
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.244
+      ]
+    },
+    "ornamentPrecompSlideTrillBach": {
+      "bBoxNE": [
+        3.532,
+        1.36
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.248
+      ]
+    },
+    "ornamentPrecompSlideTrillSuffixMuffat": {
+      "bBoxNE": [
+        3.792,
+        2.364
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.108
+      ]
+    },
+    "ornamentPrecompTrillSuffixDandrieu": {
+      "bBoxNE": [
+        3.536,
+        2.296
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "ornamentPrecompPortDeVoixMordent": {
+      "bBoxNE": [
+        4.936,
+        1.364
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.316
+      ]
+    },
+    "ornamentPrecompTrillWithMordent": {
+      "bBoxNE": [
+        3.288,
+        1.364
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.316
+      ]
+    },
+    "ornamentPrecompCadence": {
+      "bBoxNE": [
+        3.956,
+        1.052
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "ornamentPrecompCadenceWithTurn": {
+      "bBoxNE": [
+        3.956,
+        1.364
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.316
+      ]
+    },
+    "ornamentPrecompDoubleCadenceLowerPrefix": {
+      "bBoxNE": [
+        4.936,
+        1.052
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "ornamentPrecompCadenceUpperPrefix": {
+      "bBoxNE": [
+        3.58,
+        1.052
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "ornamentPrecompCadenceUpperPrefixTurn": {
+      "bBoxNE": [
+        3.58,
+        1.364
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.316
+      ]
+    },
+    "ornamentPrecompDoubleCadenceUpperPrefix": {
+      "bBoxNE": [
+        4.56,
+        1.052
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "ornamentPrecompDoubleCadenceUpperPrefixTurn": {
+      "bBoxNE": [
+        4.56,
+        1.364
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.316
+      ]
+    },
+    "ornamentPrecompMordentRelease": {
+      "bBoxNE": [
+        2.552,
+        2.296
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "ornamentPrecompMordentUpperPrefix": {
+      "bBoxNE": [
+        3.716,
+        2.24
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "ornamentPrecompInvertedMordentUpperPrefix": {
+      "bBoxNE": [
+        3.716,
+        2.24
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.316
+      ]
+    },
+    "ornamentPrecompTrillLowerSuffix": {
+      "bBoxNE": [
+        2.736,
+        1.052
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.188
+      ]
+    },
+    "brassScoop": {
+      "bBoxNE": [
+        1.28,
+        0.052
+      ],
+      "bBoxSW": [
+        0.004,
+        -1.492
+      ]
+    },
+    "brassLiftShort": {
+      "bBoxNE": [
+        1.692,
+        1.86
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "brassLiftMedium": {
+      "bBoxNE": [
+        3.244,
+        3.408
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "brassLiftLong": {
+      "bBoxNE": [
+        4.78,
+        4.944
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "brassDoitShort": {
+      "bBoxNE": [
+        1.28,
+        1.412
+      ],
+      "bBoxSW": [
+        0.004,
+        -0.132
+      ]
+    },
+    "brassDoitMedium": {
+      "bBoxNE": [
+        1.956,
+        1.384
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.16
+      ]
+    },
+    "brassDoitLong": {
+      "bBoxNE": [
+        4.596,
+        1.392
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.16
+      ]
+    },
+    "brassFallLipShort": {
+      "bBoxNE": [
+        1.172,
+        0.168
+      ],
+      "bBoxSW": [
+        0.004,
+        -1.38
+      ]
+    },
+    "brassFallLipMedium": {
+      "bBoxNE": [
+        1.956,
+        0.144
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.4
+      ]
+    },
+    "brassFallLipLong": {
+      "bBoxNE": [
+        4.596,
+        0.152
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.4
+      ]
+    },
+    "brassFallSmoothShort": {
+      "bBoxNE": [
+        1.628,
+        1.624
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "brassFallSmoothMedium": {
+      "bBoxNE": [
+        3.588,
+        3.588
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "brassFallSmoothLong": {
+      "bBoxNE": [
+        5.456,
+        5.448
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "brassFallRoughShort": {
+      "bBoxNE": [
+        1.692,
+        1.86
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "brassFallRoughMedium": {
+      "bBoxNE": [
+        3.244,
+        3.408
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "brassFallRoughLong": {
+      "bBoxNE": [
+        4.78,
+        4.944
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "brassPlop": {
+      "bBoxNE": [
+        1.172,
+        1.488
+      ],
+      "bBoxSW": [
+        0.004,
+        -0.06
+      ]
+    },
+    "brassFlip": {
+      "bBoxNE": [
+        1.516,
+        1.128
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "brassSmear": {
+      "bBoxNE": [
+        1.224,
+        0.68
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "brassBend": {
+      "bBoxNE": [
+        1.568,
+        1.128
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "brassJazzTurn": {
+      "bBoxNE": [
+        2.308,
+        1.052
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "brassMuteClosed": {
+      "bBoxNE": [
+        0.972,
+        1.06
+      ],
+      "bBoxSW": [
+        -0.076,
+        0.012
+      ]
+    },
+    "brassMuteHalfClosed": {
+      "bBoxNE": [
+        1.349,
+        1.352
+      ],
+      "bBoxSW": [
+        0.015,
+        0.0
+      ]
+    },
+    "brassMuteOpen": {
+      "bBoxNE": [
+        1.052,
+        1.084
+      ],
+      "bBoxSW": [
+        0.004,
+        0.036
+      ]
+    },
+    "brassHarmonMuteClosed": {
+      "bBoxNE": [
+        1.72,
+        1.696
+      ],
+      "bBoxSW": [
+        -0.3,
+        -0.324
+      ]
+    },
+    "brassHarmonMuteStemHalfLeft": {
+      "bBoxNE": [
+        1.72,
+        1.724
+      ],
+      "bBoxSW": [
+        -0.304,
+        -0.296
+      ]
+    },
+    "brassHarmonMuteStemHalfRight": {
+      "bBoxNE": [
+        1.72,
+        1.712
+      ],
+      "bBoxSW": [
+        -0.3,
+        -0.312
+      ]
+    },
+    "brassHarmonMuteStemOpen": {
+      "bBoxNE": [
+        1.696,
+        1.712
+      ],
+      "bBoxSW": [
+        -0.324,
+        -0.308
+      ]
+    },
+    "brassLiftSmoothShort": {
+      "bBoxNE": [
+        1.628,
+        1.624
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "brassLiftSmoothMedium": {
+      "bBoxNE": [
+        3.588,
+        3.588
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "brassLiftSmoothLong": {
+      "bBoxNE": [
+        5.456,
+        5.448
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "brassValveTrill": {
+      "bBoxNE": [
+        1.052,
+        1.048
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "doubleTongueAbove": {
+      "bBoxNE": [
+        1.032,
+        0.588
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.168
+      ]
+    },
+    "doubleTongueBelow": {
+      "bBoxNE": [
+        1.032,
+        0.168
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.588
+      ]
+    },
+    "tripleTongueAbove": {
+      "bBoxNE": [
+        1.48,
+        0.708
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.168
+      ]
+    },
+    "tripleTongueBelow": {
+      "bBoxNE": [
+        1.48,
+        0.168
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.708
+      ]
+    },
+    "windClosedHole": {
+      "bBoxNE": [
+        1.048,
+        1.048
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windThreeQuartersClosedHole": {
+      "bBoxNE": [
+        1.048,
+        1.048
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windHalfClosedHole1": {
+      "bBoxNE": [
+        1.048,
+        1.048
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windHalfClosedHole2": {
+      "bBoxNE": [
+        1.048,
+        1.048
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windHalfClosedHole3": {
+      "bBoxNE": [
+        1.2,
+        1.2
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windOpenHole": {
+      "bBoxNE": [
+        1.048,
+        1.048
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windTrillKey": {
+      "bBoxNE": [
+        2.192,
+        1.499
+      ],
+      "bBoxSW": [
+        -0.368,
+        -0.024
+      ]
+    },
+    "windFlatEmbouchure": {
+      "bBoxNE": [
+        1.488,
+        1.572
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windSharpEmbouchure": {
+      "bBoxNE": [
+        1.488,
+        1.572
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windRelaxedEmbouchure": {
+      "bBoxNE": [
+        1.048,
+        1.048
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windLessRelaxedEmbouchure": {
+      "bBoxNE": [
+        1.2,
+        1.2
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windTightEmbouchure": {
+      "bBoxNE": [
+        1.048,
+        1.048
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windLessTightEmbouchure": {
+      "bBoxNE": [
+        1.048,
+        1.048
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windVeryTightEmbouchure": {
+      "bBoxNE": [
+        1.2,
+        1.192
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.008
+      ]
+    },
+    "windWeakAirPressure": {
+      "bBoxNE": [
+        2.348,
+        1.34
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windStrongAirPressure": {
+      "bBoxNE": [
+        2.212,
+        1.2
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windReedPositionNormal": {
+      "bBoxNE": [
+        0.796,
+        1.688
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windReedPositionOut": {
+      "bBoxNE": [
+        0.792,
+        1.688
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windReedPositionIn": {
+      "bBoxNE": [
+        0.792,
+        1.688
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windMultiphonicsBlackStem": {
+      "bBoxNE": [
+        1.112,
+        1.192
+      ],
+      "bBoxSW": [
+        -1.116,
+        -1.172
+      ]
+    },
+    "windMultiphonicsWhiteStem": {
+      "bBoxNE": [
+        1.196,
+        1.364
+      ],
+      "bBoxSW": [
+        -1.196,
+        -1.36
+      ]
+    },
+    "windMultiphonicsBlackWhiteStem": {
+      "bBoxNE": [
+        1.196,
+        1.372
+      ],
+      "bBoxSW": [
+        -1.196,
+        -1.352
+      ]
+    },
+    "windMouthpiecePop": {
+      "bBoxNE": [
+        1.544,
+        2.312
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "windRimOnly": {
+      "bBoxNE": [
+        1.048,
+        1.044
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "stringsDownBow": {
+      "bBoxNE": [
+        1.324,
+        1.328
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "stringsDownBowTurned": {
+      "bBoxNE": [
+        1.324,
+        0.0
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.332
+      ]
+    },
+    "stringsUpBow": {
+      "bBoxNE": [
+        0.86,
+        1.816
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.199
+      ]
+    },
+    "stringsUpBowTurned": {
+      "bBoxNE": [
+        0.86,
+        0.199
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.816
+      ]
+    },
+    "stringsHarmonic": {
+      "bBoxNE": [
+        0.804,
+        0.8
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "stringsHalfHarmonic": {
+      "bBoxNE": [
+        0.8,
+        0.8
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "stringsMuteOn": {
+      "bBoxNE": [
+        1.552,
+        0.78
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.004
+      ]
+    },
+    "stringsMuteOff": {
+      "bBoxNE": [
+        1.552,
+        0.784
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "stringsBowBehindBridge": {
+      "bBoxNE": [
+        2.484,
+        1.016
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.064
+      ]
+    },
+    "stringsBowOnBridge": {
+      "bBoxNE": [
+        0.788,
+        0.172
+      ],
+      "bBoxSW": [
+        -0.788,
+        -0.18
+      ]
+    },
+    "stringsBowOnTailpiece": {
+      "bBoxNE": [
+        0.792,
+        0.176
+      ],
+      "bBoxSW": [
+        -0.788,
+        -0.184
+      ]
+    },
+    "stringsOverpressureDownBow": {
+      "bBoxNE": [
+        1.252,
+        1.272
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "stringsOverpressureUpBow": {
+      "bBoxNE": [
+        0.992,
+        1.968
+      ],
+      "bBoxSW": [
+        0.008,
+        0.004
+      ]
+    },
+    "stringsOverpressurePossibileDownBow": {
+      "bBoxNE": [
+        1.252,
+        1.272
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "stringsOverpressurePossibileUpBow": {
+      "bBoxNE": [
+        1.084,
+        1.98
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "stringsOverpressureNoDirection": {
+      "bBoxNE": [
+        1.252,
+        0.908
+      ],
+      "bBoxSW": [
+        0.0,
+        0.004
+      ]
+    },
+    "stringsJeteAbove": {
+      "bBoxNE": [
+        2.156,
+        0.804
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.168
+      ]
+    },
+    "stringsJeteBelow": {
+      "bBoxNE": [
+        2.156,
+        0.168
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.804
+      ]
+    },
+    "stringsFouette": {
+      "bBoxNE": [
+        0.64,
+        1.648
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "stringsVibratoPulse": {
+      "bBoxNE": [
+        1.068,
+        1.248
+      ],
+      "bBoxSW": [
+        -1.068,
+        -1.28
+      ]
+    },
+    "stringsThumbPosition": {
+      "bBoxNE": [
+        0.688,
+        1.184
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "stringsThumbPositionTurned": {
+      "bBoxNE": [
+        0.688,
+        1.184
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "stringsChangeBowDirection": {
+      "bBoxNE": [
+        3.256,
+        1.876
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.436
+      ]
+    },
+    "stringsBowBehindBridgeOneString": {
+      "bBoxNE": [
+        2.484,
+        1.692
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.076
+      ]
+    },
+    "stringsBowBehindBridgeTwoStrings": {
+      "bBoxNE": [
+        2.484,
+        1.692
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.076
+      ]
+    },
+    "stringsBowBehindBridgeThreeStrings": {
+      "bBoxNE": [
+        2.484,
+        1.692
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.076
+      ]
+    },
+    "stringsBowBehindBridgeFourStrings": {
+      "bBoxNE": [
+        2.484,
+        1.692
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.076
+      ]
+    },
+    "pluckedSnapPizzicatoBelow": {
+      "bBoxNE": [
+        1.048,
+        0.524
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.056
+      ]
+    },
+    "pluckedSnapPizzicatoAbove": {
+      "bBoxNE": [
+        1.048,
+        1.056
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.524
+      ]
+    },
+    "pluckedBuzzPizzicato": {
+      "bBoxNE": [
+        1.58,
+        0.524
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.524
+      ]
+    },
+    "pluckedLeftHandPizzicato": {
+      "bBoxNE": [
+        1.048,
+        0.524
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.524
+      ]
+    },
+    "arpeggiatoUp": {
+      "bBoxNE": [
+        0.916,
+        6.044
+      ],
+      "bBoxSW": [
+        0.004,
+        0.028
+      ]
+    },
+    "arpeggiatoDown": {
+      "bBoxNE": [
+        0.916,
+        6.0
+      ],
+      "bBoxSW": [
+        0.004,
+        -0.016
+      ]
+    },
+    "vocalMouthClosed": {
+      "bBoxNE": [
+        1.5,
+        0.404
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "vocalMouthSlightlyOpen": {
+      "bBoxNE": [
+        1.5,
+        0.724
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "vocalMouthOpen": {
+      "bBoxNE": [
+        1.5,
+        0.924
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "vocalMouthWideOpen": {
+      "bBoxNE": [
+        1.5,
+        1.324
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "vocalMouthPursed": {
+      "bBoxNE": [
+        1.0,
+        0.924
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "vocalSprechgesang": {
+      "bBoxNE": [
+        0.644,
+        1.284
+      ],
+      "bBoxSW": [
+        -0.644,
+        -0.004
+      ]
+    },
+    "vocalsSussurando": {
+      "bBoxNE": [
+        0.516,
+        1.584
+      ],
+      "bBoxSW": [
+        -0.516,
+        0.0
+      ]
+    },
+    "vocalNasalVoice": {
+      "bBoxNE": [
+        1.38,
+        2.0
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "vocalTongueClickStockhausen": {
+      "bBoxNE": [
+        2.72,
+        2.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "vocalFingerClickStockhausen": {
+      "bBoxNE": [
+        2.68,
+        2.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "vocalTongueFingerClickStockhausen": {
+      "bBoxNE": [
+        2.664,
+        2.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "vocalHalbGesungen": {
+      "bBoxNE": [
+        0.3,
+        0.372
+      ],
+      "bBoxSW": [
+        -0.3,
+        0.0
+      ]
+    },
+    "keyboardPedalPed": {
+      "bBoxNE": [
+        3.8,
+        2.088
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.032
+      ]
+    },
+    "keyboardPedalP": {
+      "bBoxNE": [
+        1.704,
+        2.088
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.16
+      ]
+    },
+    "keyboardPedalE": {
+      "bBoxNE": [
+        0.884,
+        0.94
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.104
+      ]
+    },
+    "keyboardPedalD": {
+      "bBoxNE": [
+        1.2,
+        1.56
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.104
+      ]
+    },
+    "keyboardPedalDot": {
+      "bBoxNE": [
+        0.292,
+        0.212
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.084
+      ]
+    },
+    "keyboardPedalUp": {
+      "bBoxNE": [
+        1.8,
+        1.484
+      ],
+      "bBoxSW": [
+        0.004,
+        -0.132
+      ]
+    },
+    "keyboardPedalHalf": {
+      "bBoxNE": [
+        3.0,
+        2.128
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "keyboardPedalUpNotch": {
+      "bBoxNE": [
+        1.16,
+        2.128
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "keyboardPedalHyphen": {
+      "bBoxNE": [
+        1.184,
+        1.228
+      ],
+      "bBoxSW": [
+        0.0,
+        0.76
+      ]
+    },
+    "keyboardPedalSost": {
+      "bBoxNE": [
+        4.356,
+        2.28
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.06
+      ]
+    },
+    "keyboardPedalS": {
+      "bBoxNE": [
+        1.648,
+        2.28
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.06
+      ]
+    },
+    "keyboardLeftPedalPictogram": {
+      "bBoxNE": [
+        1.768,
+        2.064
+      ],
+      "bBoxSW": [
+        -0.064,
+        -0.084
+      ]
+    },
+    "keyboardMiddlePedalPictogram": {
+      "bBoxNE": [
+        1.768,
+        2.064
+      ],
+      "bBoxSW": [
+        -0.064,
+        -0.084
+      ]
+    },
+    "keyboardRightPedalPictogram": {
+      "bBoxNE": [
+        1.768,
+        2.064
+      ],
+      "bBoxSW": [
+        -0.064,
+        -0.084
+      ]
+    },
+    "keyboardPedalHeel1": {
+      "bBoxNE": [
+        1.704,
+        2.124
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "keyboardPedalHeel2": {
+      "bBoxNE": [
+        1.704,
+        2.124
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "keyboardPedalHeel3": {
+      "bBoxNE": [
+        2.0,
+        2.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "keyboardPedalToe1": {
+      "bBoxNE": [
+        1.752,
+        2.128
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "keyboardPedalToe2": {
+      "bBoxNE": [
+        1.752,
+        2.128
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "keyboardPedalHeelToe": {
+      "bBoxNE": [
+        1.704,
+        3.252
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "keyboardPluckInside": {
+      "bBoxNE": [
+        1.98,
+        1.98
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.136
+      ]
+    },
+    "keyboardBebung2DotsAbove": {
+      "bBoxNE": [
+        1.032,
+        0.588
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.168
+      ]
+    },
+    "keyboardBebung2DotsBelow": {
+      "bBoxNE": [
+        1.032,
+        0.168
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.588
+      ]
+    },
+    "keyboardBebung3DotsAbove": {
+      "bBoxNE": [
+        1.48,
+        0.708
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.168
+      ]
+    },
+    "keyboardBebung3DotsBelow": {
+      "bBoxNE": [
+        1.48,
+        0.168
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.708
+      ]
+    },
+    "keyboardBebung4DotsAbove": {
+      "bBoxNE": [
+        2.156,
+        0.804
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.168
+      ]
+    },
+    "keyboardBebung4DotsBelow": {
+      "bBoxNE": [
+        2.156,
+        0.168
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.804
+      ]
+    },
+    "keyboardPlayWithRH": {
+      "bBoxNE": [
+        1.564,
+        4.064
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "keyboardPlayWithRHEnd": {
+      "bBoxNE": [
+        1.564,
+        4.064
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "keyboardPlayWithLH": {
+      "bBoxNE": [
+        1.564,
+        4.064
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "keyboardPlayWithLHEnd": {
+      "bBoxNE": [
+        1.564,
+        4.064
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "keyboardPedalHookStart": {
+      "bBoxNE": [
+        0.816,
+        2.128
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "keyboardPedalHookEnd": {
+      "bBoxNE": [
+        0.816,
+        2.128
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "keyboardPedalHeelToToe": {
+      "bBoxNE": [
+        3.552,
+        2.92
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "keyboardPedalToeToHeel": {
+      "bBoxNE": [
+        3.548,
+        2.92
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "keyboardPedalParensLeft": {
+      "bBoxNE": [
+        0.66,
+        2.172
+      ],
+      "bBoxSW": [
+        -0.008,
+        -0.136
+      ]
+    },
+    "keyboardPedalParensRight": {
+      "bBoxNE": [
+        0.668,
+        2.172
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.136
+      ]
+    },
+    "pictBeaterSoftXylophoneUp": {
+      "bBoxNE": [
+        1.064,
+        2.18
+      ],
+      "bBoxSW": [
+        0.12,
+        0.0
+      ]
+    },
+    "pictBeaterSoftXylophoneRight": {
+      "bBoxNE": [
+        2.324,
+        2.036
+      ],
+      "bBoxSW": [
+        0.52,
+        -0.012
+      ]
+    },
+    "pictBeaterSoftXylophoneLeft": {
+      "bBoxNE": [
+        1.924,
+        2.036
+      ],
+      "bBoxSW": [
+        0.12,
+        -0.012
+      ]
+    },
+    "pictBeaterWoodXylophoneUp": {
+      "bBoxNE": [
+        1.064,
+        2.18
+      ],
+      "bBoxSW": [
+        0.12,
+        0.0
+      ]
+    },
+    "pictBeaterWoodXylophoneRight": {
+      "bBoxNE": [
+        2.324,
+        2.036
+      ],
+      "bBoxSW": [
+        0.52,
+        -0.012
+      ]
+    },
+    "pictBeaterWoodXylophoneLeft": {
+      "bBoxNE": [
+        1.924,
+        2.036
+      ],
+      "bBoxSW": [
+        0.12,
+        -0.012
+      ]
+    },
+    "pictStickShot": {
+      "bBoxNE": [
+        1.76,
+        1.672
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.088
+      ]
+    },
+    "pictScrapeCenterToEdge": {
+      "bBoxNE": [
+        3.128,
+        3.128
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "pictScrapeEdgeToCenter": {
+      "bBoxNE": [
+        3.128,
+        3.128
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "pictScrapeAroundRim": {
+      "bBoxNE": [
+        3.132,
+        3.128
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "pictOnRim": {
+      "bBoxNE": [
+        2.016,
+        2.016
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "pictOpenRimShot": {
+      "bBoxNE": [
+        0.972,
+        1.06
+      ],
+      "bBoxSW": [
+        -0.076,
+        0.012
+      ]
+    },
+    "pictHalfOpen1": {
+      "bBoxNE": [
+        1.349,
+        1.352
+      ],
+      "bBoxSW": [
+        0.015,
+        0.0
+      ]
+    },
+    "pictHalfOpen2": {
+      "bBoxNE": [
+        1.148,
+        1.38
+      ],
+      "bBoxSW": [
+        0.004,
+        -0.244
+      ]
+    },
+    "pictOpen": {
+      "bBoxNE": [
+        1.048,
+        1.048
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "pictDamp1": {
+      "bBoxNE": [
+        1.696,
+        1.712
+      ],
+      "bBoxSW": [
+        -0.324,
+        -0.308
+      ]
+    },
+    "pictDamp2": {
+      "bBoxNE": [
+        2.512,
+        2.992
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "pictDamp3": {
+      "bBoxNE": [
+        2.512,
+        2.992
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "pictDamp4": {
+      "bBoxNE": [
+        2.512,
+        2.992
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "pictRimShotOnStem": {
+      "bBoxNE": [
+        1.144,
+        0.572
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.572
+      ]
+    },
+    "pictCenter1": {
+      "bBoxNE": [
+        2.136,
+        2.136
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "pictCenter2": {
+      "bBoxNE": [
+        2.136,
+        2.136
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "pictCenter3": {
+      "bBoxNE": [
+        2.14,
+        2.136
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "pictRim1": {
+      "bBoxNE": [
+        2.508,
+        2.136
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "pictRim2": {
+      "bBoxNE": [
+        2.136,
+        2.136
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "pictRim3": {
+      "bBoxNE": [
+        2.136,
+        2.136
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "pictNormalPosition": {
+      "bBoxNE": [
+        2.136,
+        2.14
+      ],
+      "bBoxSW": [
+        0.0,
+        0.004
+      ]
+    },
+    "pictChokeCymbal": {
+      "bBoxNE": [
+        0.608,
+        1.004
+      ],
+      "bBoxSW": [
+        0.004,
+        0.008
+      ]
+    },
+    "pictRightHandSquare": {
+      "bBoxNE": [
+        1.128,
+        1.128
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "pictLeftHandCircle": {
+      "bBoxNE": [
+        0.5,
+        0.748
+      ],
+      "bBoxSW": [
+        0.0,
+        0.248
+      ]
+    },
+    "pictSwishStem": {
+      "bBoxNE": [
+        0.992,
+        0.988
+      ],
+      "bBoxSW": [
+        -0.992,
+        -0.992
+      ]
+    },
+    "pictTurnRightStem": {
+      "bBoxNE": [
+        1.736,
+        0.528
+      ],
+      "bBoxSW": [
+        -1.736,
+        -0.52
+      ]
+    },
+    "pictTurnLeftStem": {
+      "bBoxNE": [
+        1.736,
+        0.528
+      ],
+      "bBoxSW": [
+        -1.736,
+        -0.52
+      ]
+    },
+    "pictTurnRightLeftStem": {
+      "bBoxNE": [
+        1.708,
+        0.5
+      ],
+      "bBoxSW": [
+        -1.712,
+        -0.512
+      ]
+    },
+    "pictCrushStem": {
+      "bBoxNE": [
+        1.012,
+        0.324
+      ],
+      "bBoxSW": [
+        -1.032,
+        -0.324
+      ]
+    },
+    "pictDeadNoteStem": {
+      "bBoxNE": [
+        0.644,
+        0.644
+      ],
+      "bBoxSW": [
+        -0.644,
+        -0.644
+      ]
+    },
+    "pictScrapeAroundRimClockwise": {
+      "bBoxNE": [
+        3.132,
+        3.128
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "guitarVibratoBarScoop": {
+      "bBoxNE": [
+        2.016,
+        2.104
+      ],
+      "bBoxSW": [
+        0.0,
+        0.004
+      ]
+    },
+    "guitarVibratoBarDip": {
+      "bBoxNE": [
+        2.128,
+        2.1
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "guitarShake": {
+      "bBoxNE": [
+        4.572,
+        1.428
+      ],
+      "bBoxSW": [
+        -0.004,
+        0.0
+      ]
+    },
+    "guitarString0": {
+      "bBoxNE": [
+        2.164,
+        2.156
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "guitarString1": {
+      "bBoxNE": [
+        2.16,
+        2.156
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "guitarString2": {
+      "bBoxNE": [
+        2.16,
+        2.156
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "guitarString3": {
+      "bBoxNE": [
+        2.16,
+        2.156
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "guitarString4": {
+      "bBoxNE": [
+        2.164,
+        2.156
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "guitarString5": {
+      "bBoxNE": [
+        2.16,
+        2.156
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "guitarString6": {
+      "bBoxNE": [
+        2.16,
+        2.156
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "guitarString7": {
+      "bBoxNE": [
+        2.16,
+        2.156
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "guitarString8": {
+      "bBoxNE": [
+        2.16,
+        2.156
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "guitarString9": {
+      "bBoxNE": [
+        2.16,
+        2.156
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "guitarOpenPedal": {
+      "bBoxNE": [
+        1.144,
+        1.144
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "guitarHalfOpenPedal": {
+      "bBoxNE": [
+        1.144,
+        1.144
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "guitarClosePedal": {
+      "bBoxNE": [
+        1.144,
+        1.14
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.004
+      ]
+    },
+    "guitarLeftHandTapping": {
+      "bBoxNE": [
+        1.588,
+        1.364
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.224
+      ]
+    },
+    "guitarRightHandTapping": {
+      "bBoxNE": [
+        0.788,
+        1.008
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "guitarGolpe": {
+      "bBoxNE": [
+        1.08,
+        1.128
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "guitarFadeIn": {
+      "bBoxNE": [
+        1.448,
+        1.46
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "guitarFadeOut": {
+      "bBoxNE": [
+        1.448,
+        1.46
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "guitarVolumeSwell": {
+      "bBoxNE": [
+        2.896,
+        1.46
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "guitarStrumUp": {
+      "bBoxNE": [
+        0.912,
+        2.108
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "guitarStrumDown": {
+      "bBoxNE": [
+        0.912,
+        2.108
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "guitarBarreFull": {
+      "bBoxNE": [
+        1.464,
+        1.948
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.048
+      ]
+    },
+    "guitarBarreHalf": {
+      "bBoxNE": [
+        3.264,
+        1.948
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.056
+      ]
+    },
+    "fretboard3String": {
+      "bBoxNE": [
+        1.44,
+        4.096
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "fretboard3StringNut": {
+      "bBoxNE": [
+        1.44,
+        4.096
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "fretboard4String": {
+      "bBoxNE": [
+        2.104,
+        4.096
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "fretboard4StringNut": {
+      "bBoxNE": [
+        2.104,
+        4.096
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "fretboard5String": {
+      "bBoxNE": [
+        2.776,
+        4.096
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "fretboard5StringNut": {
+      "bBoxNE": [
+        2.78,
+        4.096
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "fretboard6String": {
+      "bBoxNE": [
+        3.444,
+        4.096
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "fretboard6StringNut": {
+      "bBoxNE": [
+        3.444,
+        4.096
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "fretboardFilledCircle": {
+      "bBoxNE": [
+        0.564,
+        0.564
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "fretboardX": {
+      "bBoxNE": [
+        0.596,
+        0.596
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "fretboardO": {
+      "bBoxNE": [
+        0.564,
+        0.564
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "analyticsNebenstimme": {
+      "bBoxNE": [
+        2.532,
+        2.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "analyticsStartStimme": {
+      "bBoxNE": [
+        2.592,
+        2.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "analyticsEndStimme": {
+      "bBoxNE": [
+        1.344,
+        2.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "analyticsTheme": {
+      "bBoxNE": [
+        1.344,
+        2.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "csymDiminished": {
+      "bBoxNE": [
+        1.892,
+        1.892
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "csymHalfDiminished": {
+      "bBoxNE": [
+        1.952,
+        1.956
+      ],
+      "bBoxSW": [
+        -0.064,
+        -0.06
+      ]
+    },
+    "csymAugmented": {
+      "bBoxNE": [
+        1.58,
+        1.584
+      ],
+      "bBoxSW": [
+        0.0,
+        0.004
+      ]
+    },
+    "csymMajorSeventh": {
+      "bBoxNE": [
+        2.232,
+        1.908
+      ],
+      "bBoxSW": [
+        0.0,
+        0.004
+      ]
+    },
+    "csymMinor": {
+      "bBoxNE": [
+        1.3,
+        1.04
+      ],
+      "bBoxSW": [
+        0.0,
+        0.864
+      ]
+    },
+    "csymParensLeftTall": {
+      "bBoxNE": [
+        0.74,
+        3.988
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "csymParensRightTall": {
+      "bBoxNE": [
+        0.656,
+        3.988
+      ],
+      "bBoxSW": [
+        -0.08,
+        0.0
+      ]
+    },
+    "csymBracketLeftTall": {
+      "bBoxNE": [
+        0.62,
+        4.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "csymBracketRightTall": {
+      "bBoxNE": [
+        0.624,
+        4.0
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "csymParensLeftVeryTall": {
+      "bBoxNE": [
+        0.488,
+        3.972
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "csymParensRightVeryTall": {
+      "bBoxNE": [
+        0.428,
+        3.972
+      ],
+      "bBoxSW": [
+        -0.06,
+        0.0
+      ]
+    },
+    "csymAlteredBassSlash": {
+      "bBoxNE": [
+        1.256,
+        3.4
+      ],
+      "bBoxSW": [
+        -0.172,
+        -0.584
+      ]
+    },
+    "csymDiagonalArrangementSlash": {
+      "bBoxNE": [
+        3.996,
+        4.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "tuplet0": {
+      "bBoxNE": [
+        1.2,
+        1.516
+      ],
+      "bBoxSW": [
+        0.12,
+        -0.016
+      ]
+    },
+    "tuplet1": {
+      "bBoxNE": [
+        1.056,
+        1.472
+      ],
+      "bBoxSW": [
+        0.12,
+        0.0
+      ]
+    },
+    "tuplet2": {
+      "bBoxNE": [
+        1.252,
+        1.516
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.016
+      ]
+    },
+    "tuplet3": {
+      "bBoxNE": [
+        1.264,
+        1.516
+      ],
+      "bBoxSW": [
+        0.08,
+        -0.016
+      ]
+    },
+    "tuplet4": {
+      "bBoxNE": [
+        1.22,
+        1.476
+      ],
+      "bBoxSW": [
+        0.08,
+        0.0
+      ]
+    },
+    "tuplet5": {
+      "bBoxNE": [
+        1.232,
+        1.476
+      ],
+      "bBoxSW": [
+        0.08,
+        -0.016
+      ]
+    },
+    "tuplet6": {
+      "bBoxNE": [
+        1.228,
+        1.516
+      ],
+      "bBoxSW": [
+        0.12,
+        -0.016
+      ]
+    },
+    "tuplet7": {
+      "bBoxNE": [
+        1.324,
+        1.5
+      ],
+      "bBoxSW": [
+        0.152,
+        -0.016
+      ]
+    },
+    "tuplet8": {
+      "bBoxNE": [
+        1.296,
+        1.516
+      ],
+      "bBoxSW": [
+        0.12,
+        -0.016
+      ]
+    },
+    "tuplet9": {
+      "bBoxNE": [
+        1.24,
+        1.516
+      ],
+      "bBoxSW": [
+        0.08,
+        -0.016
+      ]
+    },
+    "tupletColon": {
+      "bBoxNE": [
+        0.484,
+        1.072
+      ],
+      "bBoxSW": [
+        0.04,
+        0.232
+      ]
+    },
+    "mensuralGclef": {
+      "bBoxNE": [
+        1.628,
+        2.68
+      ],
+      "bBoxSW": [
+        0.043,
+        -0.86
+      ]
+    },
+    "mensuralGclefPetrucci": {
+      "bBoxNE": [
+        1.379,
+        3.804
+      ],
+      "bBoxSW": [
+        0.02,
+        -0.776
+      ]
+    },
+    "chantFclef": {
+      "bBoxNE": [
+        1.048,
+        0.8
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.5
+      ]
+    },
+    "mensuralFclef": {
+      "bBoxNE": [
+        1.2,
+        0.7
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.7
+      ]
+    },
+    "mensuralFclefPetrucci": {
+      "bBoxNE": [
+        2.068,
+        2.5
+      ],
+      "bBoxSW": [
+        0.0,
+        -4.5
+      ]
+    },
+    "mensuralCclef": {
+      "bBoxNE": [
+        2.6,
+        2.0
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.0
+      ]
+    },
+    "chantCclef": {
+      "bBoxNE": [
+        0.5,
+        0.8
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.8
+      ]
+    },
+    "mensuralCclefPetrucciPosLowest": {
+      "bBoxNE": [
+        1.0,
+        3.2
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.4
+      ]
+    },
+    "mensuralCclefPetrucciPosLow": {
+      "bBoxNE": [
+        1.0,
+        3.2
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.4
+      ]
+    },
+    "mensuralCclefPetrucciPosMiddle": {
+      "bBoxNE": [
+        1.0,
+        3.2
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.2
+      ]
+    },
+    "mensuralCclefPetrucciPosHigh": {
+      "bBoxNE": [
+        1.0,
+        2.4
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.2
+      ]
+    },
+    "mensuralCclefPetrucciPosHighest": {
+      "bBoxNE": [
+        1.0,
+        1.4
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.2
+      ]
+    },
+    "mensuralProlation1": {
+      "bBoxNE": [
+        1.732,
+        0.792
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.792
+      ]
+    },
+    "mensuralProlation2": {
+      "bBoxNE": [
+        1.732,
+        0.792
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.792
+      ]
+    },
+    "mensuralProlation3": {
+      "bBoxNE": [
+        1.732,
+        1.636
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.636
+      ]
+    },
+    "mensuralProlation4": {
+      "bBoxNE": [
+        1.732,
+        1.636
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.636
+      ]
+    },
+    "mensuralProlation5": {
+      "bBoxNE": [
+        1.516,
+        0.792
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.792
+      ]
+    },
+    "mensuralProlation6": {
+      "bBoxNE": [
+        1.516,
+        0.792
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.792
+      ]
+    },
+    "mensuralProlation7": {
+      "bBoxNE": [
+        1.516,
+        0.792
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.792
+      ]
+    },
+    "mensuralProlation8": {
+      "bBoxNE": [
+        1.516,
+        1.636
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.636
+      ]
+    },
+    "mensuralProlation9": {
+      "bBoxNE": [
+        1.516,
+        1.636
+      ],
+      "bBoxSW": [
+        0.0,
+        -1.636
+      ]
+    },
+    "mensuralProlation10": {
+      "bBoxNE": [
+        1.7,
+        1.636
+      ],
+      "bBoxSW": [
+        0.184,
+        -1.636
+      ]
+    },
+    "mensuralProlation11": {
+      "bBoxNE": [
+        1.7,
+        0.792
+      ],
+      "bBoxSW": [
+        0.184,
+        -0.792
+      ]
+    },
+    "mensuralProportionTempusPerfectum": {
+      "bBoxNE": [
+        1.76,
+        0.928
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.832
+      ]
+    },
+    "mensuralProportionProportioDupla1": {
+      "bBoxNE": [
+        2.42,
+        0.832
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.832
+      ]
+    },
+    "mensuralProportionProportioDupla2": {
+      "bBoxNE": [
+        1.76,
+        0.876
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.88
+      ]
+    },
+    "mensuralProportionProportioTripla": {
+      "bBoxNE": [
+        1.76,
+        0.88
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.876
+      ]
+    },
+    "mensuralProportionProportioQuadrupla": {
+      "bBoxNE": [
+        1.768,
+        0.876
+      ],
+      "bBoxSW": [
+        0.004,
+        -0.88
+      ]
+    },
+    "mensuralProlationCombiningDot": {
+      "bBoxNE": [
+        0.404,
+        0.2
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.2
+      ]
+    },
+    "mensuralNoteheadMaximaBlack": {
+      "bBoxNE": [
+        2.0,
+        0.78
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.78
+      ]
+    },
+    "mensuralNoteheadMaximaBlackVoid": {
+      "bBoxNE": [
+        2.0,
+        0.78
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.78
+      ]
+    },
+    "mensuralNoteheadMaximaWhite": {
+      "bBoxNE": [
+        2.0,
+        0.78
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.78
+      ]
+    },
+    "mensuralNoteheadLongaBlack": {
+      "bBoxNE": [
+        1.0,
+        0.78
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.78
+      ]
+    },
+    "mensuralNoteheadLongaBlackVoid": {
+      "bBoxNE": [
+        1.0,
+        0.78
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.78
+      ]
+    },
+    "mensuralNoteheadLongaWhite": {
+      "bBoxNE": [
+        1.0,
+        0.78
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.78
+      ]
+    },
+    "mensuralNoteheadSemibrevisBlack": {
+      "bBoxNE": [
+        1.108,
+        0.768
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.768
+      ]
+    },
+    "mensuralNoteheadSemibrevisVoid": {
+      "bBoxNE": [
+        1.108,
+        0.768
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.768
+      ]
+    },
+    "mensuralNoteheadMinimaWhite": {
+      "bBoxNE": [
+        1.391,
+        0.74
+      ],
+      "bBoxSW": [
+        0.002,
+        -0.744
+      ]
+    },
+    "mensuralNoteheadSemiminimaWhite": {
+      "bBoxNE": [
+        1.391,
+        0.74
+      ],
+      "bBoxSW": [
+        0.002,
+        -0.744
+      ]
+    },
+    "mensuralBlackMaxima": {
+      "bBoxNE": [
+        2.032,
+        0.78
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.532
+      ]
+    },
+    "mensuralBlackLonga": {
+      "bBoxNE": [
+        1.032,
+        0.78
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.532
+      ]
+    },
+    "mensuralBlackBrevis": {
+      "bBoxNE": [
+        1.0,
+        0.78
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.78
+      ]
+    },
+    "mensuralBlackSemibrevis": {
+      "bBoxNE": [
+        1.108,
+        0.768
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.768
+      ]
+    },
+    "mensuralBlackSemibrevisVoid": {
+      "bBoxNE": [
+        1.68,
+        0.74
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.744
+      ]
+    },
+    "mensuralWhiteMaxima": {
+      "bBoxNE": [
+        2.032,
+        0.78
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.528
+      ]
+    },
+    "mensuralWhiteLonga": {
+      "bBoxNE": [
+        1.032,
+        0.78
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.528
+      ]
+    },
+    "mensuralWhiteBrevis": {
+      "bBoxNE": [
+        1.0,
+        0.78
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.78
+      ]
+    },
+    "chantPunctumInclinatum": {
+      "bBoxNE": [
+        0.704,
+        0.564
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.564
+      ]
+    },
+    "U+EA4F": {
+      "bBoxNE": [
+        0.82,
+        1.128
+      ],
+      "bBoxSW": [
+        0.08,
+        -0.024
+      ]
+    },
+    "figbass0": {
+      "bBoxNE": [
+        0.916,
+        1.124
+      ],
+      "bBoxSW": [
+        0.1,
+        -0.016
+      ]
+    },
+    "figbass1": {
+      "bBoxNE": [
+        0.548,
+        1.12
+      ],
+      "bBoxSW": [
+        0.048,
+        0.0
+      ]
+    },
+    "figbass2": {
+      "bBoxNE": [
+        0.884,
+        1.12
+      ],
+      "bBoxSW": [
+        0.08,
+        -0.016
+      ]
+    },
+    "figbass2Raised": {
+      "bBoxNE": [
+        1.636,
+        1.12
+      ],
+      "bBoxSW": [
+        0.1,
+        -0.016
+      ]
+    },
+    "figbass3": {
+      "bBoxNE": [
+        0.816,
+        1.124
+      ],
+      "bBoxSW": [
+        0.08,
+        -0.016
+      ]
+    },
+    "figbass4": {
+      "bBoxNE": [
+        0.984,
+        1.128
+      ],
+      "bBoxSW": [
+        0.08,
+        0.0
+      ]
+    },
+    "figbass4Raised": {
+      "bBoxNE": [
+        1.504,
+        1.124
+      ],
+      "bBoxSW": [
+        0.08,
+        0.0
+      ]
+    },
+    "figbass5Raised1": {
+      "bBoxNE": [
+        1.36,
+        1.424
+      ],
+      "bBoxSW": [
+        0.08,
+        -0.024
+      ]
+    },
+    "figbass5Raised2": {
+      "bBoxNE": [
+        1.004,
+        1.328
+      ],
+      "bBoxSW": [
+        0.1,
+        -0.016
+      ]
+    },
+    "figbass5Raised3": {
+      "bBoxNE": [
+        1.0,
+        1.124
+      ],
+      "bBoxSW": [
+        0.08,
+        -0.304
+      ]
+    },
+    "figbass6": {
+      "bBoxNE": [
+        0.864,
+        1.128
+      ],
+      "bBoxSW": [
+        0.08,
+        -0.016
+      ]
+    },
+    "figbass6Raised": {
+      "bBoxNE": [
+        1.108,
+        1.124
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.016
+      ]
+    },
+    "figbass7": {
+      "bBoxNE": [
+        0.868,
+        1.128
+      ],
+      "bBoxSW": [
+        0.08,
+        -0.008
+      ]
+    },
+    "figbass7Raised1": {
+      "bBoxNE": [
+        1.046,
+        1.128
+      ],
+      "bBoxSW": [
+        0.1,
+        -0.008
+      ]
+    },
+    "figbass7Raised2": {
+      "bBoxNE": [
+        0.916,
+        1.322
+      ],
+      "bBoxSW": [
+        0.1,
+        -0.008
+      ]
+    },
+    "figbass8": {
+      "bBoxNE": [
+        0.848,
+        1.124
+      ],
+      "bBoxSW": [
+        0.08,
+        -0.016
+      ]
+    },
+    "figbass9": {
+      "bBoxNE": [
+        0.864,
+        1.14
+      ],
+      "bBoxSW": [
+        0.08,
+        -0.016
+      ]
+    },
+    "figbass9Raised": {
+      "bBoxNE": [
+        1.12,
+        1.14
+      ],
+      "bBoxSW": [
+        0.004,
+        -0.016
+      ]
+    },
+    "figbassDoubleFlat": {
+      "bBoxNE": [
+        1.124,
+        1.256
+      ],
+      "bBoxSW": [
+        0.084,
+        -0.116
+      ]
+    },
+    "figbassFlat": {
+      "bBoxNE": [
+        0.628,
+        1.216
+      ],
+      "bBoxSW": [
+        0.08,
+        -0.116
+      ]
+    },
+    "figbassNatural": {
+      "bBoxNE": [
+        0.48,
+        1.2
+      ],
+      "bBoxSW": [
+        0.08,
+        -0.296
+      ]
+    },
+    "figbassSharp": {
+      "bBoxNE": [
+        0.68,
+        1.24
+      ],
+      "bBoxSW": [
+        0.084,
+        -0.204
+      ]
+    },
+    "figbassDoubleSharp": {
+      "bBoxNE": [
+        0.9,
+        0.856
+      ],
+      "bBoxSW": [
+        0.084,
+        0.04
+      ]
+    },
+    "figbassBracketLeft": {
+      "bBoxNE": [
+        0.42,
+        1.372
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.212
+      ]
+    },
+    "figbassBracketRight": {
+      "bBoxNE": [
+        0.32,
+        1.372
+      ],
+      "bBoxSW": [
+        -0.1,
+        -0.212
+      ]
+    },
+    "figbassParensLeft": {
+      "bBoxNE": [
+        0.372,
+        1.34
+      ],
+      "bBoxSW": [
+        0.008,
+        -0.22
+      ]
+    },
+    "figbassParensRight": {
+      "bBoxNE": [
+        0.44,
+        1.34
+      ],
+      "bBoxSW": [
+        0.076,
+        -0.22
+      ]
+    },
+    "figbassPlus": {
+      "bBoxNE": [
+        0.756,
+        0.744
+      ],
+      "bBoxSW": [
+        0.024,
+        0.012
+      ]
+    },
+    "figbass6Raised2": {
+      "bBoxNE": [
+        0.752,
+        1.354
+      ],
+      "bBoxSW": [
+        0.004,
+        0.0
+      ]
+    },
+    "wiggleTrillFastest": {
+      "bBoxNE": [
+        0.752,
+        0.976
+      ],
+      "bBoxSW": [
+        -0.184,
+        0.432
+      ]
+    },
+    "wiggleTrillFasterStill": {
+      "bBoxNE": [
+        0.776,
+        0.976
+      ],
+      "bBoxSW": [
+        -0.108,
+        0.416
+      ]
+    },
+    "wiggleTrillFaster": {
+      "bBoxNE": [
+        0.936,
+        0.98
+      ],
+      "bBoxSW": [
+        0.0,
+        0.42
+      ]
+    },
+    "wiggleTrillFast": {
+      "bBoxNE": [
+        0.976,
+        0.98
+      ],
+      "bBoxSW": [
+        0.0,
+        0.42
+      ]
+    },
+    "wiggleTrill": {
+      "bBoxNE": [
+        1.097,
+        0.98
+      ],
+      "bBoxSW": [
+        -0.12,
+        0.412
+      ]
+    },
+    "wiggleTrillSlow": {
+      "bBoxNE": [
+        1.308,
+        0.98
+      ],
+      "bBoxSW": [
+        -0.096,
+        0.412
+      ]
+    },
+    "wiggleTrillSlower": {
+      "bBoxNE": [
+        1.308,
+        0.98
+      ],
+      "bBoxSW": [
+        -0.096,
+        0.412
+      ]
+    },
+    "wiggleTrillSlowerStill": {
+      "bBoxNE": [
+        1.416,
+        0.98
+      ],
+      "bBoxSW": [
+        -0.096,
+        0.412
+      ]
+    },
+    "wiggleTrillSlowest": {
+      "bBoxNE": [
+        1.536,
+        0.98
+      ],
+      "bBoxSW": [
+        -0.096,
+        0.412
+      ]
+    },
+    "wiggleArpeggiatoUp": {
+      "bBoxNE": [
+        1.24,
+        0.524
+      ],
+      "bBoxSW": [
+        -0.176,
+        0.0
+      ]
+    },
+    "wiggleArpeggiatoDown": {
+      "bBoxNE": [
+        1.24,
+        0.524
+      ],
+      "bBoxSW": [
+        -0.176,
+        0.0
+      ]
+    },
+    "wiggleArpeggiatoUpSwash": {
+      "bBoxNE": [
+        2.116,
+        0.56
+      ],
+      "bBoxSW": [
+        -0.192,
+        0.0
+      ]
+    },
+    "wiggleArpeggiatoDownSwash": {
+      "bBoxNE": [
+        1.956,
+        0.48
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.1
+      ]
+    },
+    "wiggleArpeggiatoUpArrow": {
+      "bBoxNE": [
+        1.924,
+        0.556
+      ],
+      "bBoxSW": [
+        0.024,
+        -0.356
+      ]
+    },
+    "wiggleArpeggiatoDownArrow": {
+      "bBoxNE": [
+        1.968,
+        0.704
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.208
+      ]
+    },
+    "wiggleGlissando": {
+      "bBoxNE": [
+        1.078,
+        0.444
+      ],
+      "bBoxSW": [
+        -0.079,
+        0.0
+      ]
+    },
+    "wiggleVibrato": {
+      "bBoxNE": [
+        0.668,
+        0.476
+      ],
+      "bBoxSW": [
+        -0.056,
+        0.0
+      ]
+    },
+    "wiggleVibratoWide": {
+      "bBoxNE": [
+        0.908,
+        0.896
+      ],
+      "bBoxSW": [
+        -0.096,
+        0.0
+      ]
+    },
+    "guitarVibratoStroke": {
+      "bBoxNE": [
+        0.668,
+        0.476
+      ],
+      "bBoxSW": [
+        -0.056,
+        0.0
+      ]
+    },
+    "guitarWideVibratoStroke": {
+      "bBoxNE": [
+        0.908,
+        0.896
+      ],
+      "bBoxSW": [
+        -0.096,
+        0.0
+      ]
+    },
+    "wiggleWavyNarrow": {
+      "bBoxNE": [
+        2.064,
+        1.064
+      ],
+      "bBoxSW": [
+        -0.064,
+        -1.064
+      ]
+    },
+    "wiggleWavy": {
+      "bBoxNE": [
+        3.064,
+        1.064
+      ],
+      "bBoxSW": [
+        -0.064,
+        -1.064
+      ]
+    },
+    "wiggleWavyWide": {
+      "bBoxNE": [
+        4.064,
+        1.064
+      ],
+      "bBoxSW": [
+        -0.064,
+        -1.064
+      ]
+    },
+    "wiggleSquareWaveNarrow": {
+      "bBoxNE": [
+        2.064,
+        0.564
+      ],
+      "bBoxSW": [
+        -0.064,
+        -0.564
+      ]
+    },
+    "wiggleSquareWave": {
+      "bBoxNE": [
+        3.064,
+        0.564
+      ],
+      "bBoxSW": [
+        -0.064,
+        -0.564
+      ]
+    },
+    "wiggleSquareWaveWide": {
+      "bBoxNE": [
+        4.064,
+        0.564
+      ],
+      "bBoxSW": [
+        -0.064,
+        -0.564
+      ]
+    },
+    "wiggleSawtoothNarrow": {
+      "bBoxNE": [
+        2.06,
+        1.064
+      ],
+      "bBoxSW": [
+        -0.072,
+        -1.064
+      ]
+    },
+    "wiggleSawtooth": {
+      "bBoxNE": [
+        3.06,
+        1.06
+      ],
+      "bBoxSW": [
+        -0.068,
+        -1.068
+      ]
+    },
+    "wiggleSawtoothWide": {
+      "bBoxNE": [
+        4.06,
+        1.064
+      ],
+      "bBoxSW": [
+        -0.068,
+        -1.064
+      ]
+    },
+    "wiggleGlissandoGroup1": {
+      "bBoxNE": [
+        1.3,
+        2.444
+      ],
+      "bBoxSW": [
+        -0.064,
+        0.0
+      ]
+    },
+    "wiggleGlissandoGroup2": {
+      "bBoxNE": [
+        0.572,
+        3.22
+      ],
+      "bBoxSW": [
+        -0.076,
+        0.0
+      ]
+    },
+    "wiggleGlissandoGroup3": {
+      "bBoxNE": [
+        0.576,
+        4.232
+      ],
+      "bBoxSW": [
+        -0.076,
+        0.0
+      ]
+    },
+    "wiggleCircularConstant": {
+      "bBoxNE": [
+        1.088,
+        0.048
+      ],
+      "bBoxSW": [
+        -0.012,
+        -1.18
+      ]
+    },
+    "wiggleCircularConstantFlipped": {
+      "bBoxNE": [
+        1.088,
+        1.18
+      ],
+      "bBoxSW": [
+        -0.012,
+        -0.048
+      ]
+    },
+    "wiggleCircularConstantLarge": {
+      "bBoxNE": [
+        2.196,
+        0.048
+      ],
+      "bBoxSW": [
+        -0.012,
+        -2.312
+      ]
+    },
+    "wiggleCircularConstantFlippedLarge": {
+      "bBoxNE": [
+        2.196,
+        2.312
+      ],
+      "bBoxSW": [
+        -0.012,
+        -0.048
+      ]
+    },
+    "wiggleCircularStart": {
+      "bBoxNE": [
+        1.872,
+        2.112
+      ],
+      "bBoxSW": [
+        0.0,
+        0.516
+      ]
+    },
+    "wiggleCircularLargest": {
+      "bBoxNE": [
+        4.464,
+        2.192
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "wiggleCircularLargerStill": {
+      "bBoxNE": [
+        2.956,
+        1.924
+      ],
+      "bBoxSW": [
+        -0.456,
+        0.068
+      ]
+    },
+    "wiggleCircularLarger": {
+      "bBoxNE": [
+        2.3,
+        1.76
+      ],
+      "bBoxSW": [
+        -0.412,
+        0.096
+      ]
+    },
+    "wiggleCircularLarge": {
+      "bBoxNE": [
+        1.688,
+        1.756
+      ],
+      "bBoxSW": [
+        -0.38,
+        0.296
+      ]
+    },
+    "wiggleCircular": {
+      "bBoxNE": [
+        1.792,
+        1.688
+      ],
+      "bBoxSW": [
+        -0.212,
+        0.34
+      ]
+    },
+    "wiggleCircularSmall": {
+      "bBoxNE": [
+        1.2,
+        1.704
+      ],
+      "bBoxSW": [
+        -0.396,
+        0.384
+      ]
+    },
+    "wiggleCircularEnd": {
+      "bBoxNE": [
+        0.572,
+        1.576
+      ],
+      "bBoxSW": [
+        -0.468,
+        1.136
+      ]
+    },
+    "wiggleVibratoStart": {
+      "bBoxNE": [
+        1.96,
+        1.272
+      ],
+      "bBoxSW": [
+        0.0,
+        0.004
+      ]
+    },
+    "wiggleVibratoSmallestFastest": {
+      "bBoxNE": [
+        0.556,
+        0.368
+      ],
+      "bBoxSW": [
+        -0.064,
+        0.0
+      ]
+    },
+    "wiggleVibratoSmallestFasterStill": {
+      "bBoxNE": [
+        0.612,
+        0.368
+      ],
+      "bBoxSW": [
+        -0.084,
+        0.0
+      ]
+    },
+    "wiggleVibratoSmallestFaster": {
+      "bBoxNE": [
+        0.664,
+        0.368
+      ],
+      "bBoxSW": [
+        -0.124,
+        0.0
+      ]
+    },
+    "wiggleVibratoSmallestFast": {
+      "bBoxNE": [
+        0.792,
+        0.368
+      ],
+      "bBoxSW": [
+        -0.104,
+        0.0
+      ]
+    },
+    "wiggleVibratoSmallestSlow": {
+      "bBoxNE": [
+        0.924,
+        0.368
+      ],
+      "bBoxSW": [
+        -0.1,
+        0.0
+      ]
+    },
+    "wiggleVibratoSmallestSlower": {
+      "bBoxNE": [
+        1.092,
+        0.368
+      ],
+      "bBoxSW": [
+        -0.1,
+        0.0
+      ]
+    },
+    "wiggleVibratoSmallestSlowest": {
+      "bBoxNE": [
+        1.252,
+        0.368
+      ],
+      "bBoxSW": [
+        -0.12,
+        0.0
+      ]
+    },
+    "wiggleVibratoSmallFastest": {
+      "bBoxNE": [
+        0.624,
+        0.556
+      ],
+      "bBoxSW": [
+        -0.092,
+        -0.056
+      ]
+    },
+    "wiggleVibratoSmallFasterStill": {
+      "bBoxNE": [
+        0.716,
+        0.556
+      ],
+      "bBoxSW": [
+        -0.1,
+        -0.056
+      ]
+    },
+    "wiggleVibratoSmallFaster": {
+      "bBoxNE": [
+        0.812,
+        0.556
+      ],
+      "bBoxSW": [
+        -0.112,
+        -0.056
+      ]
+    },
+    "wiggleVibratoSmallFast": {
+      "bBoxNE": [
+        0.952,
+        0.556
+      ],
+      "bBoxSW": [
+        -0.104,
+        -0.056
+      ]
+    },
+    "wiggleVibratoSmallSlow": {
+      "bBoxNE": [
+        1.096,
+        0.556
+      ],
+      "bBoxSW": [
+        -0.128,
+        -0.056
+      ]
+    },
+    "wiggleVibratoSmallSlower": {
+      "bBoxNE": [
+        1.288,
+        0.556
+      ],
+      "bBoxSW": [
+        -0.14,
+        -0.056
+      ]
+    },
+    "wiggleVibratoSmallSlowest": {
+      "bBoxNE": [
+        1.604,
+        0.556
+      ],
+      "bBoxSW": [
+        -0.064,
+        -0.056
+      ]
+    },
+    "wiggleVibratoMediumFastest": {
+      "bBoxNE": [
+        0.828,
+        0.8
+      ],
+      "bBoxSW": [
+        -0.088,
+        -0.164
+      ]
+    },
+    "wiggleVibratoMediumFasterStill": {
+      "bBoxNE": [
+        0.932,
+        0.8
+      ],
+      "bBoxSW": [
+        -0.108,
+        -0.164
+      ]
+    },
+    "wiggleVibratoMediumFaster": {
+      "bBoxNE": [
+        1.088,
+        0.8
+      ],
+      "bBoxSW": [
+        -0.116,
+        -0.164
+      ]
+    },
+    "wiggleVibratoMediumFast": {
+      "bBoxNE": [
+        1.292,
+        0.8
+      ],
+      "bBoxSW": [
+        -0.104,
+        -0.164
+      ]
+    },
+    "wiggleVibratoMediumSlow": {
+      "bBoxNE": [
+        1.492,
+        0.8
+      ],
+      "bBoxSW": [
+        -0.124,
+        -0.164
+      ]
+    },
+    "wiggleVIbratoMediumSlower": {
+      "bBoxNE": [
+        1.784,
+        0.8
+      ],
+      "bBoxSW": [
+        -0.124,
+        -0.164
+      ]
+    },
+    "wiggleVibratoMediumSlowest": {
+      "bBoxNE": [
+        2.104,
+        0.8
+      ],
+      "bBoxSW": [
+        -0.136,
+        -0.164
+      ]
+    },
+    "wiggleVibratoLargeFastest": {
+      "bBoxNE": [
+        1.164,
+        1.272
+      ],
+      "bBoxSW": [
+        -0.108,
+        -0.508
+      ]
+    },
+    "wiggleVibratoLargeFasterStill": {
+      "bBoxNE": [
+        1.372,
+        1.272
+      ],
+      "bBoxSW": [
+        -0.108,
+        -0.508
+      ]
+    },
+    "wiggleVibratoLargeFaster": {
+      "bBoxNE": [
+        1.6,
+        1.272
+      ],
+      "bBoxSW": [
+        -0.124,
+        -0.508
+      ]
+    },
+    "wiggleVibratoLargeFast": {
+      "bBoxNE": [
+        1.872,
+        1.272
+      ],
+      "bBoxSW": [
+        -0.14,
+        -0.508
+      ]
+    },
+    "wiggleVibratoLargeSlow": {
+      "bBoxNE": [
+        2.256,
+        1.272
+      ],
+      "bBoxSW": [
+        -0.12,
+        -0.508
+      ]
+    },
+    "wiggleVibratoLargeSlower": {
+      "bBoxNE": [
+        2.696,
+        1.272
+      ],
+      "bBoxSW": [
+        -0.128,
+        -0.508
+      ]
+    },
+    "wiggleVibratoLargeSlowest": {
+      "bBoxNE": [
+        3.196,
+        1.272
+      ],
+      "bBoxSW": [
+        -0.136,
+        -0.508
+      ]
+    },
+    "wiggleVibratoLargestFastest": {
+      "bBoxNE": [
+        1.668,
+        2.096
+      ],
+      "bBoxSW": [
+        -0.12,
+        -1.232
+      ]
+    },
+    "wiggleVibratoLargestFasterStill": {
+      "bBoxNE": [
+        2.004,
+        2.096
+      ],
+      "bBoxSW": [
+        -0.084,
+        -1.232
+      ]
+    },
+    "wiggleVibratoLargestFaster": {
+      "bBoxNE": [
+        2.348,
+        2.096
+      ],
+      "bBoxSW": [
+        -0.096,
+        -1.232
+      ]
+    },
+    "wiggleVibratoLargestFast": {
+      "bBoxNE": [
+        2.748,
+        2.096
+      ],
+      "bBoxSW": [
+        -0.128,
+        -1.232
+      ]
+    },
+    "wiggleVibratoLargestSlow": {
+      "bBoxNE": [
+        3.284,
+        2.096
+      ],
+      "bBoxSW": [
+        -0.12,
+        -1.232
+      ]
+    },
+    "wiggleVIbratoLargestSlower": {
+      "bBoxNE": [
+        3.944,
+        2.096
+      ],
+      "bBoxSW": [
+        -0.116,
+        -1.232
+      ]
+    },
+    "wiggleVibratoLargestSlowest": {
+      "bBoxNE": [
+        4.672,
+        2.096
+      ],
+      "bBoxSW": [
+        -0.148,
+        -1.232
+      ]
+    },
+    "wiggleRandom1": {
+      "bBoxNE": [
+        7.988,
+        1.46
+      ],
+      "bBoxSW": [
+        -0.012,
+        -0.832
+      ]
+    },
+    "wiggleRandom2": {
+      "bBoxNE": [
+        7.988,
+        1.6
+      ],
+      "bBoxSW": [
+        -0.012,
+        -0.884
+      ]
+    },
+    "wiggleRandom3": {
+      "bBoxNE": [
+        7.988,
+        1.632
+      ],
+      "bBoxSW": [
+        -0.012,
+        -1.128
+      ]
+    },
+    "wiggleRandom4": {
+      "bBoxNE": [
+        7.988,
+        2.432
+      ],
+      "bBoxSW": [
+        -0.012,
+        -1.496
+      ]
+    },
+    "arrowBlackUp": {
+      "bBoxNE": [
+        0.664,
+        1.984
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowBlackRight": {
+      "bBoxNE": [
+        1.744,
+        0.72
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.08
+      ]
+    },
+    "arrowBlackDownRight": {
+      "bBoxNE": [
+        0.0,
+        0.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowBlackDown": {
+      "bBoxNE": [
+        0.664,
+        1.984
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowBlackLeft": {
+      "bBoxNE": [
+        1.744,
+        0.72
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.08
+      ]
+    },
+    "arrowheadBlackUp": {
+      "bBoxNE": [
+        0.912,
+        1.196
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowheadBlackUpRight": {
+      "bBoxNE": [
+        1.152,
+        1.148
+      ],
+      "bBoxSW": [
+        0.004,
+        0.004
+      ]
+    },
+    "arrowheadBlackRight": {
+      "bBoxNE": [
+        1.196,
+        0.912
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowheadBlackDownRight": {
+      "bBoxNE": [
+        1.152,
+        1.148
+      ],
+      "bBoxSW": [
+        0.004,
+        0.004
+      ]
+    },
+    "arrowheadBlackDown": {
+      "bBoxNE": [
+        0.912,
+        1.196
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowheadBlackDownLeft": {
+      "bBoxNE": [
+        1.152,
+        1.148
+      ],
+      "bBoxSW": [
+        0.004,
+        0.004
+      ]
+    },
+    "arrowheadBlackLeft": {
+      "bBoxNE": [
+        1.196,
+        0.912
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowheadBlackUpLeft": {
+      "bBoxNE": [
+        1.152,
+        1.148
+      ],
+      "bBoxSW": [
+        0.004,
+        0.004
+      ]
+    },
+    "arrowheadWhiteUp": {
+      "bBoxNE": [
+        0.912,
+        1.196
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowheadWhiteUpRight": {
+      "bBoxNE": [
+        1.152,
+        1.148
+      ],
+      "bBoxSW": [
+        0.004,
+        0.004
+      ]
+    },
+    "arrowheadWhiteRight": {
+      "bBoxNE": [
+        1.196,
+        0.912
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowheadWhiteDownRight": {
+      "bBoxNE": [
+        1.152,
+        1.148
+      ],
+      "bBoxSW": [
+        0.004,
+        0.004
+      ]
+    },
+    "arrowheadWhiteDown": {
+      "bBoxNE": [
+        0.912,
+        1.196
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowheadWhiteDownLeft": {
+      "bBoxNE": [
+        1.152,
+        1.148
+      ],
+      "bBoxSW": [
+        0.004,
+        0.004
+      ]
+    },
+    "arrowheadWhiteLeft": {
+      "bBoxNE": [
+        1.196,
+        0.912
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowheadWhiteUpLeft": {
+      "bBoxNE": [
+        1.152,
+        1.148
+      ],
+      "bBoxSW": [
+        0.004,
+        0.004
+      ]
+    },
+    "arrowheadOpenUp": {
+      "bBoxNE": [
+        0.836,
+        1.116
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowheadOpenUpRight": {
+      "bBoxNE": [
+        1.044,
+        1.048
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowheadOpenRight": {
+      "bBoxNE": [
+        1.116,
+        0.836
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowheadOpenDownRight": {
+      "bBoxNE": [
+        1.044,
+        1.048
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowheadOpenDown": {
+      "bBoxNE": [
+        0.836,
+        1.116
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowheadOpenDownLeft": {
+      "bBoxNE": [
+        1.044,
+        1.048
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowheadOpenLeft": {
+      "bBoxNE": [
+        1.116,
+        0.836
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrowheadOpenUpLeft": {
+      "bBoxNE": [
+        1.044,
+        1.048
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "miscEyeglasses": {
+      "bBoxNE": [
+        4.652,
+        2.216
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "metricModulationArrowLeft": {
+      "bBoxNE": [
+        1.744,
+        1.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.2
+      ]
+    },
+    "metricModulationArrowRight": {
+      "bBoxNE": [
+        1.744,
+        1.0
+      ],
+      "bBoxSW": [
+        0.004,
+        0.2
+      ]
+    },
+    "timeSigCut2": {
+      "bBoxNE": [
+        1.552,
+        1.58
+      ],
+      "bBoxSW": [
+        0.1,
+        -1.58
+      ]
+    },
+    "octaveLoco": {
+      "bBoxNE": [
+        3.068,
+        1.408
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "metNoteDoubleWhole": {
+      "bBoxNE": [
+        1.872,
+        0.932
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "metNoteDoubleWholeSquare": {
+      "bBoxNE": [
+        1.444,
+        1.012
+      ],
+      "bBoxSW": [
+        0.02,
+        -0.08
+      ]
+    },
+    "metNoteWhole": {
+      "bBoxNE": [
+        1.456,
+        0.932
+      ],
+      "bBoxSW": [
+        0.0,
+        0.028
+      ]
+    },
+    "metNoteHalfUp": {
+      "bBoxNE": [
+        1.12,
+        2.76
+      ],
+      "bBoxSW": [
+        0.0,
+        0.028
+      ]
+    },
+    "metNoteHalfDown": {
+      "bBoxNE": [
+        1.12,
+        -0.04
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.772
+      ]
+    },
+    "metNoteQuarterUp": {
+      "bBoxNE": [
+        1.044,
+        2.76
+      ],
+      "bBoxSW": [
+        0.0,
+        0.028
+      ]
+    },
+    "metNoteQuarterDown": {
+      "bBoxNE": [
+        1.044,
+        -0.04
+      ],
+      "bBoxSW": [
+        0.0,
+        -2.892
+      ]
+    },
+    "metNote8thUp": {
+      "bBoxNE": [
+        1.784,
+        2.8
+      ],
+      "bBoxSW": [
+        0.0,
+        0.028
+      ]
+    },
+    "metNote8thDown": {
+      "bBoxNE": [
+        1.04,
+        -0.04
+      ],
+      "bBoxSW": [
+        0.0,
+        -3.216
+      ]
+    },
+    "metNote16thUp": {
+      "bBoxNE": [
+        1.804,
+        2.88
+      ],
+      "bBoxSW": [
+        0.0,
+        0.028
+      ]
+    },
+    "metNote32ndUp": {
+      "bBoxNE": [
+        1.72,
+        2.88
+      ],
+      "bBoxSW": [
+        0.004,
+        0.028
+      ]
+    },
+    "metAugmentationDot": {
+      "bBoxNE": [
+        0.344,
+        0.664
+      ],
+      "bBoxSW": [
+        0.0,
+        0.32
+      ]
+    },
+    "U+ECC3": {
+      "bBoxNE": [
+        0.998,
+        1.39
+      ],
+      "bBoxSW": [
+        0.104,
+        -0.016
+      ]
+    },
+    "fingering0": {
+      "bBoxNE": [
+        0.728,
+        1.0
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.012
+      ]
+    },
+    "fingering1": {
+      "bBoxNE": [
+        0.58,
+        1.0
+      ],
+      "bBoxSW": [
+        -0.001,
+        0.0
+      ]
+    },
+    "fingering2": {
+      "bBoxNE": [
+        0.752,
+        1.02
+      ],
+      "bBoxSW": [
+        0.004,
+        -0.02
+      ]
+    },
+    "fingering3": {
+      "bBoxNE": [
+        0.748,
+        1.0
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.02
+      ]
+    },
+    "fingering4": {
+      "bBoxNE": [
+        0.776,
+        1.0
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "fingering5": {
+      "bBoxNE": [
+        0.72,
+        1.0
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.02
+      ]
+    },
+    "fingeringTUpper": {
+      "bBoxNE": [
+        0.908,
+        1.004
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "fingeringPLower": {
+      "bBoxNE": [
+        1.34,
+        1.0
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.488
+      ]
+    },
+    "fingeringTLower": {
+      "bBoxNE": [
+        0.644,
+        1.368
+      ],
+      "bBoxSW": [
+        0.004,
+        -0.032
+      ]
+    },
+    "fingeringILower": {
+      "bBoxNE": [
+        0.756,
+        1.448
+      ],
+      "bBoxSW": [
+        0.128,
+        -0.024
+      ]
+    },
+    "fingeringMLower": {
+      "bBoxNE": [
+        1.664,
+        0.992
+      ],
+      "bBoxSW": [
+        0.128,
+        -0.024
+      ]
+    },
+    "fingeringALower": {
+      "bBoxNE": [
+        1.096,
+        0.992
+      ],
+      "bBoxSW": [
+        0.12,
+        -0.024
+      ]
+    },
+    "fingeringCLower": {
+      "bBoxNE": [
+        0.892,
+        0.992
+      ],
+      "bBoxSW": [
+        0.108,
+        -0.024
+      ]
+    },
+    "fingeringXLower": {
+      "bBoxNE": [
+        1.3,
+        0.992
+      ],
+      "bBoxSW": [
+        -0.02,
+        -0.024
+      ]
+    },
+    "fingeringELower": {
+      "bBoxNE": [
+        0.932,
+        0.992
+      ],
+      "bBoxSW": [
+        0.108,
+        -0.024
+      ]
+    },
+    "fingeringOLower": {
+      "bBoxNE": [
+        0.952,
+        0.992
+      ],
+      "bBoxSW": [
+        0.108,
+        -0.024
+      ]
+    },
+    "fingeringSubstitutionAbove": {
+      "bBoxNE": [
+        1.12,
+        1.46
+      ],
+      "bBoxSW": [
+        0.0,
+        1.1
+      ]
+    },
+    "fingeringSubstitutionBelow": {
+      "bBoxNE": [
+        1.12,
+        -0.1
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.46
+      ]
+    },
+    "fingeringSubstitutionDash": {
+      "bBoxNE": [
+        0.792,
+        0.568
+      ],
+      "bBoxSW": [
+        0.0,
+        0.44
+      ]
+    },
+    "fingeringMultipleNotes": {
+      "bBoxNE": [
+        0.632,
+        1.096
+      ],
+      "bBoxSW": [
+        0.0,
+        0.0
+      ]
+    },
+    "fingeringLeftParenthesis": {
+      "bBoxNE": [
+        0.352,
+        1.096
+      ],
+      "bBoxSW": [
+        0.004,
+        -0.084
+      ]
+    },
+    "fingeringRightParenthesis": {
+      "bBoxNE": [
+        0.352,
+        1.096
+      ],
+      "bBoxSW": [
+        0.004,
+        -0.084
+      ]
+    },
+    "fingeringLeftBracket": {
+      "bBoxNE": [
+        0.316,
+        1.076
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.08
+      ]
+    },
+    "fingeringRightBracket": {
+      "bBoxNE": [
+        0.272,
+        1.076
+      ],
+      "bBoxSW": [
+        -0.044,
+        -0.08
+      ]
+    },
+    "fingeringSeparatorMiddleDot": {
+      "bBoxNE": [
+        0.516,
+        0.7
+      ],
+      "bBoxSW": [
+        0.092,
+        0.276
+      ]
+    },
+    "fingeringSeparatorMiddleDotWhite": {
+      "bBoxNE": [
+        0.516,
+        0.7
+      ],
+      "bBoxSW": [
+        0.092,
+        0.276
+      ]
+    },
+    "fingeringSeparatorSlash": {
+      "bBoxNE": [
+        0.648,
+        1.224
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.264
+      ]
+    },
+    "csymAccidentalFlat": {
+      "bBoxNE": [
+        0.984,
+        2.828
+      ],
+      "bBoxSW": [
+        0.0,
+        0.028
+      ]
+    },
+    "csymAccidentalNatural": {
+      "bBoxNE": [
+        0.724,
+        2.8
+      ],
+      "bBoxSW": [
+        0.0,
+        0.08
+      ]
+    },
+    "csymAccidentalSharp": {
+      "bBoxNE": [
+        0.972,
+        2.76
+      ],
+      "bBoxSW": [
+        0.004,
+        0.04
+      ]
+    },
+    "csymAccidentalDoubleSharp": {
+      "bBoxNE": [
+        1.144,
+        1.452
+      ],
+      "bBoxSW": [
+        0.0,
+        0.308
+      ]
+    },
+    "csymAccidentalDoubleFlat": {
+      "bBoxNE": [
+        1.812,
+        2.832
+      ],
+      "bBoxSW": [
+        0.0,
+        0.032
+      ]
+    },
+    "csymAccidentalTripleSharp": {
+      "bBoxNE": [
+        2.172,
+        2.464
+      ],
+      "bBoxSW": [
+        0.0,
+        0.016
+      ]
+    },
+    "csymAccidentalTripleFlat": {
+      "bBoxNE": [
+        2.5,
+        2.5
+      ],
+      "bBoxSW": [
+        0.0,
+        0.028
+      ]
+    },
+    "fingeringLeftParenthesisItalic": {
+      "bBoxNE": [
+        0.512,
+        1.096
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.084
+      ]
+    },
+    "fingeringRightParenthesisItalic": {
+      "bBoxNE": [
+        0.392,
+        1.084
+      ],
+      "bBoxSW": [
+        -0.116,
+        -0.096
+      ]
+    },
+    "fingeringLeftBracketItalic": {
+      "bBoxNE": [
+        0.508,
+        1.076
+      ],
+      "bBoxSW": [
+        0.0,
+        -0.08
+      ]
+    },
+    "fingeringRightBracketItalic": {
+      "bBoxNE": [
+        0.432,
+        1.076
+      ],
+      "bBoxSW": [
+        -0.084,
+        -0.08
+      ]
+    },
+    "tupletParenthesisLeftItalic": {
+      "bBoxNE": [
+        0.776,
+        1.68
+      ],
+      "bBoxSW": [
+        0.068,
+        -0.26
+      ]
+    },
+    "tupletParenthesisRightItalic": {
+      "bBoxNE": [
+        0.688,
+        1.6
+      ],
+      "bBoxSW": [
+        -0.024,
+        -0.34
+      ]
+    },
+    "tupletParenthesisLeftRoman": {
+      "bBoxNE": [
+        0.696,
+        1.728
+      ],
+      "bBoxSW": [
+        0.092,
+        -0.288
+      ]
+    },
+    "tupletParenthesisRightRoman": {
+      "bBoxNE": [
+        0.648,
+        1.74
+      ],
+      "bBoxSW": [
+        0.04,
+        -0.28
+      ]
+    },
+    "tupletBracketLeftItalic": {
+      "bBoxNE": [
+        0.836,
+        1.72
+      ],
+      "bBoxSW": [
+        -0.128,
+        -0.16
+      ]
+    },
+    "tupletBracketRightItalic": {
+      "bBoxNE": [
+        0.764,
+        1.72
+      ],
+      "bBoxSW": [
+        -0.2,
+        -0.16
+      ]
+    },
+    "tupletBracketLeftRoman": {
+      "bBoxNE": [
+        0.536,
+        1.72
+      ],
+      "bBoxSW": [
+        0.052,
+        -0.16
+      ]
+    },
+    "tupletBracketRightRoman": {
+      "bBoxNE": [
+        0.536,
+        1.72
+      ],
+      "bBoxSW": [
+        0.052,
+        -0.16
+      ]
+    }
+  }
+}
